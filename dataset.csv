@@ -1,0 +1,946 @@
+S.No,Question,Bloom's Level,Keywords
+1,An antenna has a noise temperature of 35 K and is matched into a receiver which has a noise temperature of 100 K. Calculate (a) the noise power density and (b) the noise power for a bandwidth of 36 MHz.,L3 – Apply,Calculate
+2,Which is the best access protocol for satellite communication and justify using its advantages?,L5 – Evaluate,Justify
+3,What is inter-modulation and how its effects are reduced in FDMA system ?,L2 – Understand,Explain
+4,Distinguish between Noise temperature and Noise Figure of a system.,L4 – Analyze,Distinguish
+5,Draw T1 carrier 24 Chanel TDM frame and explain.,L2 – Understand,"Explain, Draw"
+6,What is inter-modulation?,L1 – Remember,Define
+7,Write a short note on concatenated codes.,L2 – Understand,Explain
+8,"Elaborate the procedures involved in test equipment measurements on G/T, C/NO and EIRP with reference to the  earth segment ",L2 – Understand,Elaborate
+9,Develop the schemes for compression and encryption that are implemented in satellite communication,L6 – Create,Develop
+10,"Assume there are two reference bursts in a frame. Each reference bursts is 576 bits. The preamble for each user burst is 560 bits and guard time equivalent number of bits is 128 bits. For 2ms frame time and 95% frame efficiency, (i)Find number of user bursts that can be supported when TDMA transmission rate is 120 Mbps.(ii) If number of bursts are 12, find TDMA transmission rate for the same.(iii)Find the number of voice channels [Voice channel rate=64 Kbps].",L3 – Apply,Find
+11,Explore and analyze in detail the mathematical substantiation of BPSK and QPSK demodulators,L4 – Analyze,Analyze
+12,Compare the BER performance of BPSK and QPSK schemes,L4 – Analyze,Compare
+13,Develop in detail the concept of pre-assigned FDMA with supporting logic.,L6 – Create,Develop
+14,Is a satellite communication is secure? justify?,L5 – Evaluate,Justify
+15,List out the frequency bands used for satellite services.,L1 – Remember,List
+16,A satellite is in a 322 km high circular orbit. Determine: The orbital angular velocity in radians per second.,L3 – Apply,Determine
+17,A satellite in an elliptical orbit around the earth has an apogee of 39 152 km and a perigee of 500 km. What is the orbital period of this satellite? Give your answer in hours.,L3 – Apply,Calculate
+18,"The earth rotates once per sidereal day, show that the radius of the GEO is 42 164.17 km.",L4 – Analyze,Analyze
+19,State the Mean Time Between Failures (MTBF).,L1 – Remember,State
+20,"A satellite at a distance of 40 000 km from a point on the earth’s surface radiates a power of 10W from an antenna with a gain of 17 dB in the direction of the observer. Find the flux density at the receiving point, and the power received by an earth station antenna at this point with an effective area of 10 m2.",L3 – Apply,Find
+21,Explain in detail about the  Reconfigurable CMOS receivers for Global Navigation Satellite Systems.,L2 – Understand,Explain
+22,With the necessary derivation discuss about the Hohmann Transfer orbit and its importance in the satellite launch.,L4 – Analyze,Analyze
+23,"A particular launch from Cape Canaveral released a TDRSS satellite into a circular low orbit, with an orbital height of 270 km. At this point, the TDRSS orbit was inclined to the earth’s equator by approximately 28°. The TDRSS satellite needed to be placed into a GTO once released from the launch adaptor, with the apogee of the GTO at geostationary altitude and the perigee at the height of the original circular orbit.(i) What was the eccentricity of the GTO?(ii) What was the period of the GTO?(iii) What was the difference in velocity of the satellite in GTO between when it was at apogee and when it was at perigee?",L3 – Apply,Apply
+24,"With a neat diagram, explain the procedure for measuring critical satellite parameters like C/N0 and G/T. Emphasize on the significance of these parameters",L2 – Understand,Explain
+25,Mechanically analyse the orbital mechanics of a satellite using the three Kepler’s laws and derive the expression for orbital velocity as well as the distance required form the earth’s surface to the satellite when it is in GEO,L4 – Analyze,"Analyze, Derive"
+26,For the FDMA System with Total Bandwidth in 200KHZ and it has 10 Channels Calculate BW for each channel.,L3 – Apply,Calculate
+27,List the frequency planning Types in FDMA Satellite Transponder.,L1 – Remember,List
+28,Find Total Guard Band of FOMA which has 5 channels with each 25KHz and Total Bandwidth 150KHZ (Loss).,L3 – Apply,Find
+29,State the significance of interleaving in satellite communication.,L1 – Remember,State
+30,"In a 64-QAM system, if the symbol rate is 1 Msymbols/s, what is the data rate?",L3 – Apply,Calculate
+31,"Draw the constellation diagram for BPSK, QPSK and also draw the waveform for given binary code ""100011001""",L3 – Apply,Draw
+32,"Elaborate the method in which the available frequency spectrum is divided into smaller frequency spectrum is divided into smaller frequency channels, each assigned to a specific user or group of users. Explain it with necessary block and equation. ",L2 – Understand,"Explain, Elaborate"
+33,"A satellite link achieves a CNR in the receiver under clear air conditions of 14.0 dB (14.0 dB = power ratio of 25.) The receiver has a SRRC filter with a noise bandwidth of 1.0 MHz and a roll off factor What are the bit rate, symbol rate, ",L3 – Apply,Calculate
+34,"Design an encoder for (7,4) binary cyclic generated by g(x)=1+x+x3 and verify its operation using message vector 1010.(ii) Discuss in detail the differences between FEC and ARQ. Cite the scenarios when each of the error control technique will be suitable.",L6 – Create,Design
+35,"A satellite link uses a  Determine the bit rate that can be sent through the link with BPSK, and with QPSK. Find the bit error rate for each modulation in clear air conditions and for the 0.1% of the year conditions. Which modulation would you recommend for this system?",L5 – Evaluate,Recommend
+36,Mention the significance of eccentricity in satellite orbits.,L1 – Remember,Mention
+37,"Calculate the orbital period of a satellite at an altitude of 500 km. (Assume Earth's radius = 6371 km, G=6.67×10?11 M=5.97×1024)",L3 – Apply,Calculate
+38,What is perturbation in satellite motion?,L1 – Remember,Define
+39,Calculate the C/N ratio for a system with uplink G/T = 25 dB/K and uplink power of 30 dBW. Assume other losses sum to 10 dB.,L3 – Apply,Calculate
+40,What is the significance of Turbo codes in satellite links?,L1 – Remember,Define
+41,"For a satellite link using QPSK, calculate the spectral efficiency if the symbol rate is 1 Msps and the bandwidth is 1 MHz.",L3 – Apply,Calculate
+42,"What is DAMA, and how does it optimize satellite capacity?",L2 – Understand,Explain
+43,What is onboard processing in satellites?,L1 – Remember,Define
+44,Write the concept of spot beams in DTH services.,L1 – Remember,State
+45,Calculate the total delay for a VSAT communication with a round-trip signal time of 540 ms.,L3 – Apply,Calculate
+46,"An earth station situated in the Docklands of London, England, needs to calculate the look angle to a geostationary satellite in the Indian Ocean operated by Intelsat. The details of the earth s",L3 – Apply,Calculate
+47,"Explain in detail the functions of the major satellite subsystems: AOCS, TTC&M, power system, and communication subsystem. Highlight their interdependencies with examples.",L2 – Understand,Explain
+48,"A three-axis stabilized satellite has two solar arrays. Each array has an area of 5 m2. At the beginning of life each of the solar sails generate 4 kW of electrical power, which falls to 3.6 kW at the end of the satellite’s useful lifetime. 1 kW of power is needed for housekeeping (running the satellite systems) and 3 kW is devoted to the telecommunication system.  Calculate the efficiency of the solar cells at beginning of life. Assume an incident solar power of 1.36 kW/m2, and normal incidence of sunlight on the sails; Calculate the efficiency of the solar cells at end of life. And, If one of the solar sails fails and produces no power, how much power is available to the telecommunication system",L3 – Apply,Calculate
+49,Explain the design process for a satellite link. Derive the equation for C/N ratio for uplink and downlink and illustrate with an example involving both GEO and LEO satellites.,L4 – Analyze,Derive
+50,"For a satellite communication system, derive the relationship between Bit Error Rate (BER) and Eb/N0 for BPSK. Perform a comparative analysis of BER for BPSK, QPSK, and QAM.",L4 – Analyze,Derive
+51,"Describe the implementation of CDMA in satellite systems. Derive the capacity formula for a CDMA system and discuss the factors influencing its performance, such as processing gain and interference.",L4 – Analyze,Derive
+52,"Discuss the architecture, working, and applications of VSAT networks. Explain the role of access control protocols and techniques in managing network traffic.",L2 – Understand,"Explain, Discuss"
+53,"Analyze the technical challenges in designing and operating weather satellites. Discuss their applications in meteorology, disaster management, and climate monitoring.",L4 – Analyze,Analyze
+54,Design a satellite system to provide communication services for a rural area. Your answer should include: Choosing the type of satellite orbit and explaining why it is suitable.• Describing the main satellite subsystems and their roles.• Calculating how weather conditions like rain could affect the signal and how to overcome it.• Explaining the type of modulation and multiple access techniques you would use to serve multiple users efficiently.,L6 – Create,Design
+55,Is FET a current controlled or voltage controlled device? Justify?,L5 – Evaluate,Justify
+56,Define Flux density.,L1 – Remember,Define
+57,Write the conversion between radian to degree and degree to radian.,L1 – Remember,State
+58,Find the frequency and period of sinewave with ?=500 rad/sec.,L3 – Apply,Find
+59,Define Root mean square value.,L1 – Remember,Define
+60,Draw the VI characteristics of JFET.,L3 – Apply,Draw
+61,"When a current of 2mA is supplied to a coil with 100 turns, a magnetic flux of magnitude 0.2Wb is linked with it. Find the self-inductance of this coil.",L3 – Apply,Find
+62,"Derive the phasor relationship between current and voltage for Resistor, Inductor and Capacitor.",L4 – Analyze,Derive
+63,Explain in detail about the self and mutual inductance of the coil and derive the relationship between both.,L4 – Analyze,Derive
+64,Discuss in detail about the working principles of JEFET and Plot its VI characteristics.,L2 – Understand,Discuss
+65,Discuss in detail about the working principles of MOSFET and Plot its VI characteristics.,L2 – Understand,Discuss
+66,Explain in detail about the VI Characteristics of Zener diode and discuss the influence of the Avalanche and Zener breakdown in the diode.,L2 – Understand,"Explain, Discuss"
+67,Write the relationship of the energy level in the shell and between the shells.,L1 – Remember,State
+68,Define Electron Volt.,L1 – Remember,Define
+69,Illustrate the conduction in semiconductor due to electron and hole.,L2 – Understand,Illustrate
+70,compare the 3 region in output characteristics of CC amplifier,L4 – Analyze,Compare
+71,"In a common base connection, current amplification factor is 0.9. If the emitter current is 1mA, determine the value of base current.",L3 – Apply,Determine
+72,How will you find the voltage across the resistor in series is the current flow in the circuit is not given?,L3 – Apply,Find
+73,"If R1 = 2?, R2 = 4?, R3 = 6?, determine the electric current flows in the circuit below.",L3 – Apply,Determine
+74,Explain in detail about the input and output configuration of CE Amplifier with necessary characteristic graph.,L2 – Understand,Explain
+75,Define: Sampling and Quantization.,L1 – Remember,Define
+76,What is the Role of Compression in File Format?,L2 – Understand,Explain
+77,An image is 2400 pixels wide and 2400 pixels high. The image was scanned at 300dpi. What is the physical size of the image?,L3 – Apply,Calculate
+78,Write briefly about Order Statistics Filter.,L2 – Understand,Explain
+79,"Describe in detail with appropriate examples, the types of images based on attributes and based on colour. Also discuss about the classification based on dimensions and data types. ",L2 – Understand,"Describe, Discuss"
+80,"Enumerate in detail with appropriate description and expression, the noise categories based on distribution, where the pixel values are characterized by a Random Variable.",L2 – Understand,Explain
+81,"Explain in detail about how the Image can be restored using the Constrained Linear Algebraic method, assuming no knowledge about the noise present in the image.",L2 – Understand,Explain
+82,"Consider a 4- pt DFT; Find the Basis Function, Sequency and State Whether it is Unitary or Not.",L3 – Apply,Find
+83,"Explain in detail with appropriate expressions, the Multi Resolution expansion using Discrete Wavelet Transform (DWT).",L2 – Understand,Explain
+84,"Explain in detail about how the Image can be restored and noise can be removed using the Wiener Filter, assuming partial knowledge of the degradation function is known.",L2 – Understand,Explain
+85,Define the term: Fuzzy Logic.,L1 – Remember,Define
+86,Write the Membership function for the output to be binary in a given set A.,L3 – Apply,Apply
+87,List some of the representations of defining a set.,L1 – Remember,List
+88,"Find the Power Set and Cardinality of the given set, X = {3, 6, 9, 12}. Also find the Cardinality of Power Set.",L3 – Apply,Find
+89,Draw the Mathematical Model of Artificial Neuron. Also differentiate the terminology relationships between Biological Neuron and Artificial Neuron. ,L4 – Analyze,Differentiate
+90,Write briefly about Reinforcement Learning.,L2 – Understand,Explain
+91,Obtain the output of the Neuron Y for the Network shown below using Activation function as Binary Sigmoidal ,L3 – Apply,Obtain
+92,Determine the forward voltage and forward current [forward bias] for each of the diode model also find the voltage across the limiting resistor in each cases. Assumed rd’ = 10W at the determined value of forward current.,L3 – Apply,"Determine, Find"
+93,"Write the Mesh equation for network shown in below circuit. Using determinants, calculate the mesh currents I1 ,I2, I3.",L3 – Apply,Calculate
+94,Determine the nodal voltages of the circuit given in Figure. Also determine the current I indicated in the circuit.,L3 – Apply,Determine
+95,Find the resistance of the circuit shown in below Figure between A and B,L3 – Apply,Find
+96,It is necessary to compare Two Sensors based upon their detection levels and gain settings. The table of gain setting and sensor detection levels with a standard item being monitored providing typical membership values to represent the detection levels for each sensor in the table given below. Calculate: ,L4 – Analyze,Compare
+97,"Let A and B be Fuzzy Sets in the Universe of Discourse U. for a given element X on the Universe, Explain the Fuzzy Set Theoretic Operations. Also enumerate with appropriate expressions the properties of Fuzzy Sets.",L2 – Understand,Explain
+98,Implement XOR Function using McCulloch- Pitts Neuron. (Consider Binary Data).,L3 – Apply,Implement
+99,Design a Hebb Net to implement Logical AND Function. (Use Bipolar Inputs and Bipolar Targets).,L6 – Create,Design
+100,"Construct a Kohonen Self- Organizing Maps to Cluster the four given Vectors, [0 0 1 1], [1 0 0 0], [0 1 1 0] and [0 0 0 1]. The number of clusters to be formed is Two. Assume an Initial Learning Rate of 0.5.",L6 – Create,Construct
+101,Compute the complex conjugate and Hermitian Matrix of F.,L3 – Apply,Compute
+102, Perform the Histogram Specification on the given 8 x 8 Image. Also the    Target histogram is specified.Write briefly the Applications of Histogram Equalization. ,L3 – Apply,Perform
+103,Write the Delta Rule For Single Output Unit in the ADALINE Network.,L1 – Remember,State
+104,Write the two major functions of an Expert System.,L1 – Remember,State
+105,Write the general way of representing human knowledge in terms of Formation of Rules.,L1 – Remember,State
+106,List out the three basic features involved in characterizing Membership Function.,L1 – Remember,List
+107,Write briefly about how the Algorithm Search for the Optimal solution in the Random Search Optimization Method.,L2 – Understand,Explain
+108,Write briefly about the Perceptron Learning Rule and also write the expression for the Output ‘y’.,L2 – Understand,Explain
+109,List out the stopping criteria for a maximization problem in the Derivative- Free optimization Technique.,L1 – Remember,List
+110,"Explain in detail with appropriate examples and expressions, the Four modes of  Fuzzy Approximate Reasoning in the Fuzzy Logic Implementations.",L2 – Understand,Explain
+111,Explain in detail the Sugeno fuzzy model with its corresponding antecedent and consequent MFs and over all input-output surfaces. And also differentiate the Mamdani fuzzy model with Sugeno fuzzy model.,L4 – Analyze,Differentiate
+112,Discuss in detail with appropriate illustrations the Architecture and Algorithm of the Radial Bias Function Network. ,L4 – Analyze,Analyze
+113,"Using back- propagation network, find the new weights for the network shown below. It is presented with the input pattern [0,1] and the target output is 1. Use Learning Rate  ? = 0.25 and binary sigmoidal activation function.",L3 – Apply,Find
+114,Discuss in detail with appropriate illustrations the Architecture and Algorithm of the Perceptron Algorithm for Single Output classes and Multiple Output Classes. ,L2 – Understand,Discuss
+115,The field coil of a D.C. Generator has a resistance of 250? and is supplied from a 220V Source. If the current in the field coil is to be limited to 0.44A. Calculate the resistance to be connected in series with the coil.,L3 – Apply,Calculate
+116,Compare the features of Series and Parallel Circuits.,L4 – Analyze,Compare
+117,What is the value of the Unknown Resistor R shown in the circuit below. If the voltage drop across the 500? resistor is 2.5V. All the resistor are in ohms.,L3 – Apply,Calculate
+118,State Maximum Power Transfer Theorem.,L1 – Remember,State
+119,"Two resistors R1 and R2 are connected in Parallel and a Voltage of 200V DC is applied to the terminals. The total current drawn is 20A, R1=30 ?. Find R2 and power dissipated in each resistor, in the circuit shown below. ",L3 – Apply,Find
+120,Find the Equivalent resistance between the terminals A and B.,L3 – Apply,Find
+121,Determine the current in the 5 ? resistor shown in the figure below.,L3 – Apply,Determine
+122,"Calculate the following for the circuits given,",L3 – Apply,Calculate
+123,Determine the Power supplied by the 2V Source for the circuit given below.,L3 – Apply,Determine
+124,Determine the Current flowing Left to Right through the 15? Resistor.,L3 – Apply,Determine
+125,Use Mesh Analysis to determine the three mesh currents in the circuit given below.,L3 – Apply,Determine
+126,Obtain the Common Relationship between Frequency and Radian Frequency.,L2 – Understand,Explain
+127,"Define: Peak Amplitude, Peak Value.",L1 – Remember,Define
+128,Find the period of periodic waveform with a frequency of ,L3 – Apply,Find
+129,State Reciprocity Theorem.,L1 – Remember,State
+130,Write briefly the Property of a Coil for Resonance.,L2 – Understand,Explain
+131,Derive the Expression for the Voltages and Currents in a Series Resonant Circuit with appropriate graphical representation. ,L4 – Analyze,Derive
+132,"With appropriate illustration, Derive the Bandwidth of a RLC Circuit in Resonant Network.",L4 – Analyze,Derive
+133,Explain in detail with neat circuit diagram the Characteristics of the Series RLC Resonant Circuit and also derive the Resonant Frequency of the Same.        ,L4 – Analyze,Derive
+134,Find the Norton equivalent circuit for the network in the shaded area in Fig. Shown below.,L3 – Apply,Find
+135,"Given the network in Fig. shown below, find the value of RL for maximum power to the load, and find the maximum power to the load.",L3 – Apply,Find
+136,"Consider a random variable that has a uniform distribution over 32 outcomes. To identify an outcome, you need a label that takes on 32 different values. Find the entropy for the same.",L3 – Apply,Find
+137,"Prove H (X, Y ) = H (X) + H (Y|X).",L4 – Analyze,Prove
+138,Mention the significance of chain rule in Information Theory.,L2 – Understand,Explain
+139,Define Kullback–Leibler distance between two probability mass functions p(x) and q(x).,L1 – Remember,Define
+140,List the assumption to be made to transfer data in the memory less channel.,L1 – Remember,List
+141,The conditional entropy H (Xn|X1) increases with n for a stationary Markov process. Justify the statement.,L5 – Evaluate,Justify
+142,State Kraft inequality For any instantaneous code.,L1 – Remember,State
+143,"S Let X1 and X2 be discrete random variables drawn according to probability mass functions p1(·) and p2(·) over the respective alphabets X1 = {1, 2,...,m} and X2 ={m + 1,...,n}. Let
+X ={?(X1 with probability ?,@X2 with probability 1 - ?)?
+(a) Find H (X) in terms of H (X1), H (X2), and ?.
+(b) Maximize over ? to show that 2H(X) ? 2H(X1) + 2H(X2) and
+interpret using the notion that 2H(X) is the effective alphabet size
+",L4 – Analyze,Analyze
+144,"Derive the relationship between Entropy and Mutual Information. Also, Find the entropy of the state X, at time n of a two-state Markov chain.",L4 – Analyze,Derive
+145,"p(x, y) be given by find and draw the venn diagram ",L3 – Apply,"Find, Draw"
+146,"Explain entropy rate of a random walk for an example, that a king moves at random on an 8 × 8 chessboard. The king has eight moves in the interior, five moves at the edges, and three moves at the corners.",L2 – Understand,Explain
+147,"Consider a random variable X taking values in the set X = {1, 2, 3, 4, 5} with probabilities 0.25, 0.25, 0.2, 0.15, 0.15, respectively. (a) Find the binary and ternary Huffman codes.
+(b) Find the Entropy, expected code length, Variance, Redundancy,  Efficiency for this encoding.
+
+",L3 – Apply,Find
+148,Under what conditions does H(X | g(Y)) =  H(X|Y) ?,L4 – Analyze,Analyze
+149,What is source coding? Define code length & code efficiency. Give the relation between it.,L1 – Remember,Define
+150,State any four properties of entropy.,L1 – Remember,State
+151,What the significance of the entropy H(X/Y) of a communication system where X is the transmitter and Y is the receiver.,L2 – Understand,Explain
+152,"Let (X, Y) have the following joint distribution: The marginal distribution for X is ( ½ , 1/4 ,  1/8 , 1/8 ) and y is( 1/4 , 1/4 , 1/4 , 1/4 ) Find H(X,Y) 
+",L3 – Apply,Find
+153,State Kraft inequality for any instantaneous code.,L1 – Remember,State
+154,Explain the Binary Erasure Channel and prove that its capacity C=1-P.,L4 – Analyze,Prove
+155,"The World Series is a seven-game series that terminates as soon as either team wins four games. Assuming that A and B are equally matched and that the games are independentLet X be the random variable calculate H(X), H(Y), H(YIX) and H(X)Y).",L3 – Apply,Calculate
+156,"Given a Binary channel matrix Assume P(x1) = 1/3, P(x2) = 2/3. Find H(X) , H(Y) ,H(Y/X) , I(X,Y) and draw channel diagram. ",L3 – Apply,"Find, Draw"
+157,"Consider the random variable  X = (0.49 , 0.26, 0.12, 0.04,0.04, 0.03, 0.02)    
+i. Find a binary Huffman code for X. 
+ii. Find the expected codelength , Efficiency , Redundancy and variance for this encoding.
+iii. Find a Ternary code for X 
+",L3 – Apply,Find
+158,"A source emits symbol Xi , 1 ? i ? 6 in the BCD format with probabilities of Xi  is given in table, At a rate Rs = 9.6 K baud,
+(i) Find Transmission Rate , Data rate of source.
+(ii) Apply Shannon-Fano to the symbol. Are there any disadvantages in the resulting code word?
+(iii) What is the original symbol of Shannon-Fano coded 110011110000110101100 ?
+(iv) What is the data rate of the signal after Shannon-Fano coding? What is the compression factor?
+(v) Derive the coding efficiency, of both BCD as well as Shannon-Fano coding signal?
+",L4 – Analyze,Derive
+159,"Find the Canonical POS for the given function F(A,B,C) = ? ( 2,4,5,6) and write the expression. ",L3 – Apply,Find
+160,Draw the 4-bit Adder –Subtractor circuit ,L3 – Apply,Draw
+161,Give the bit-pair recoding of the number.10001111010001 ,L3 – Apply,Apply
+162,What are called as special values in IEEE floating point representation and why we need it? ,L2 – Understand,Explain
+163,"Reduce the following function using k-map and implement in basic gates f(A, B,C) = A’C+ AB’C+B’C’",L3 – Apply,"Implement, Reduce"
+164,   Subtract (1010) from (1111) using 1's complement  ,L3 – Apply,Apply
+165,b)      Subtract (100) from (11) using 2's complement. ,L3 – Apply,Apply
+166,c)      Subtraction  831 from 670 using 10's complement method ,L3 – Apply,Apply
+167,d)      Subtract 231 from 470 using 9's complement method ,L3 – Apply,Apply
+168,Reduce the Boolean expression: A = XY + X(Y+Z) + Y(Y+Z) using Boolean Algebra ,L3 – Apply,Reduce
+169,"Implement the following Boolean function with NAND gates(2 input ): F (x, y, z) = ?(1, 2, 3, 4, 5, 7) ",L3 – Apply,Implement
+170,Explain the concept behind the Booth’s multiplication algorithm and multiply M=010111 and Q=010011 using this algorithm. ,L3 – Apply,Apply
+171,Write and explain Non restoring algorithm. And divide 11 by 5 using this algorithm ,L3 – Apply,Apply
+172,"Simplify the following in  and implement in basic gates F(A, B, C, D) = ?m(0,1,2,5,8,9,10) ",L3 – Apply,"Implement, Simplify"
+173,   Express the numbers 384 in IEEE 32-bit floating-point format  ,L3 – Apply,Apply
+174,The number 1 10000011 11000000000000000000000 use the IEEE 32-bit floating-point format. What is the equivalent decimal value?  ,L3 – Apply,Calculate
+175,"For the following C statement, what is the corresponding MIPS Assembly code? Assume that the variables f, g, h, and i are given and could be considered 32-bit integers as declared in a C program. Use a minimal number of MIPS assembly instructions. f = g + (h - 5); ",L3 – Apply,Calculate
+176,Define Amdahl's law. ,L1 – Remember,Define
+177,What are the differences between CISC & RISC processors? ,L4 – Analyze,Analyze
+178,Why is the Wait for Memory-Function-Completed step needed when reading from or writing to the main memory? ,L2 – Understand,Explain
+179,Define Structural Hazard in Pipelining and state an example. ,L1 – Remember,"Define, State"
+180,Registers R4 and R5 contain the decimal numbers 2000 and 3000 before each of the following addressing modes is used to access a memory operand. What is the effective address (EA) in each case? ,L3 – Apply,Calculate
+181,What is stack? Explain the purpose of stack to execute a subroutine and nesting of subroutines in RISC processors. ,L2 – Understand,Explain
+182,Brief about Von Neumann Architecture with neat diagram. ,L2 – Understand,Explain
+183,Consider two different implementations of the same instruction Set architecture. The instructions can be divided ,L4 – Analyze,Analyze
+184,"Given a program with a dynamic instruction count of 1.0E6 instructions divided into classes as follows: 10% class A, 20% class B, 50% class C, and 20% class D, which implementation is faster? What is the global CPI for each implementation? Find the clock cycles",L3 – Apply,Find
+185,"What are the five general steps followed to fetch and execute an instruction? Draw the data path to achieve those 5 stages. Using this, write the Sequence of actions needed to fetch and execute the instructions:  a) Add R3, R4, R5 
+b) Load R5, X(R7). 
+",L4 – Analyze,Analyze
+186,"A metric. A function p(x, y) is a metric if for all x, y,Show that p(X, Y) = H(XY) + H(YX) satisfies the first, second and fourth properties above. If we say that X Y if there is a one-to-one function mapping X to Y, then the third property is also satisfied, and p(X, Y) is a metric and Verify ",L4 – Analyze,Verify
+187,What is pipelining? What are the advantages of pipelining? Draw the pipelined version (5 stage) of data path and control to fetch and execute an instruction. ,L3 – Apply,Draw
+188,What is addressing mode? Write in detail about any 5 addressing modes with suitable example. ,L2 – Understand,Explain
+189,What is Data Hazard and Control Hazard? Brief about the solutions to overcome each of these Hazards. ,L2 – Understand,Explain
+190,When the process is said to be Wide-sense stationary process in statistical signal processing?,L1 – Remember,State
+191,what is ensemble Average? ,L1 – Remember,Define
+192,Define Periodogram. ,L1 – Remember,Define
+193,If Bartlett’s method is used to estimate the power spectrum of a process from a sequence of N=2000 samples. What is the minimum length L that may be used for each sequence if we are to have a resolution of del f =0.005?  ,L3 – Apply,Estimate
+194,What are the problems cast in the wiener filtering process?,L2 – Understand,Explain
+195,Write the range of µ in adaptive filtering and its role in filtering technique.,L2 – Understand,Explain
+196,what is the need of signal detection and estimation? ,L2 – Understand,Explain
+197,Differentiate ML and MAP estimators in signal parameter estimation.,L4 – Analyze,Differentiate
+198,Mention the  role of timing phase in symbol  estimation.,L2 – Understand,Explain
+199,Why the transmitting and receiving signal should synchronized? ,L2 – Understand,Explain
+200, State Special type of Random Process. Derive the Yule-Walker equation from the Autoregressive Moving Average Random Process,L4 – Analyze,Derive
+201,Explain in detail about the spectral factorization with an appropriate example,L2 – Understand,Explain
+202, The power spectrum of a random process x(n) (5+4cos2w) /(10+6cosw) Find the whitening filter H(z) that produces unit variance white noise when the input is x(n). ,L3 – Apply,Find
+203,"The estimated autocorrelation sequence of a random process x(n) for lags k=0,1,2,3,4  are rx(0) =2,  rx(1)=1,  rx(2)=1 , rx(3) = 0.5 , rx(4)= 0       Estimate the power spectrum of x(n) for each of the following cases.",L3 – Apply,Estimate
+204,"Design a first order linear predictor  that minimizes the mean-square error in the prediction of , and find the minimum mean square error.Consider the predictor of form . Find the value of c, (0) and (1) that minimize the mean square error.",L4 – Analyze,Analyze
+205,Derive the Wiener-Holf equation using FIR model and determine the minimum mean square error in detail.,L4 – Analyze,Derive
+206, how the signal detection is done in M-aray Signalling? Explain in detail about the minmax decision criteria. ,L2 – Understand,Explain
+207,Explain the Kalman filter estimation approach in detail.  Derive the expression for Kalman gain that minimizes mean square error.,L4 – Analyze,Derive
+208,How the Carrier Recovery and Symbol Synchronization is performed in Signal Parameter  estimation,L2 – Understand,Explain
+209, Detail about decision-directed parameter estimation and non decision-directed parameter estimation with suitable example and explanation.,L4 – Analyze,Analyze
+210,"For the given autocorrelation sequence rx(0) =1, rx(1)=0.8, rx(2)=0.5, rx(3)0.1. Find the reflection co-efficients, model parameter and the modeling error for j=1,2,3 using Levinson Durbin algorithm.",L3 – Apply,Find
+211,Draw the logic diagram for 3 bit ring counter.,L3 – Apply,Draw
+212,Write a HDL module for JK flip flop.,L6 – Create,Design
+213,Design Master — Slave configuration using D flip flop,L6 – Create,Design
+214,Compare Synchronous and Asynchronous counters.,L4 – Analyze,Compare
+215,What is the difference between Static and Dynamic RAM?,L4 – Analyze,Analyze
+216,Analyze the given synchronous sequential circuit with state diagram.,L4 – Analyze,Analyze
+217,Design a 2 bit asynchronous up/down counter.,L6 – Create,Design
+218,Design a synchronous sequential circuit using D flip flop for the given state diagram.,L6 – Create,Design
+219,Design a synchronous Mod-6 counter using T flip flops.,L6 – Create,Design
+220,Briefly explain about Volatile and Non-volatile memory and it types.,L2 – Understand,Explain
+221,Show that the characteristic equation for the complement output of a JK flip-flop is Q' (t + 1) = J' Q' + KQ,L4 – Analyze,Analyze
+222,"The following is the truth table of a three input, four output combinational circuits. Tabulate the PAL programming table for the circuit.",L3 – Apply,Apply
+223,How many number of flip flops/clock pulses are required to design the following counters and shift registers?,L3 – Apply,Apply
+224,Design the PLA Programming structure for the 4 Boolean functions listed below. Also minimize the number of product terms.,L6 – Create,Design
+225,With neat logic diagram explain the working principle of PISO and SIPO shift registers.,L2 – Understand,Explain
+226,Find the complement of the expression (x+y’+z)(x’+z’)(x+y) ,L3 – Apply,Find
+227,State DeMorgan’s theorem. ,L1 – Remember,State
+228,Convert (41.6875)10 to Binary. ,L3 – Apply,Convert
+229,What do you mean by weighted code? Give example. ,L1 – Remember,Define
+230,Obtain the logic circuit diagram for 1-bit comparator. ,L3 – Apply,Obtain
+231,Design a BCD to Decimal Decoder using the unused combinations of the BCD code as don’t care conditions. ,L6 – Create,Design
+232,Translate each of the following POS expressions into its equivalent logic gate circuit: ,L3 – Apply,Apply
+233,"Simplify the Boolean function using Kmap  F?w,x, y,z? ? ??1,3,7,11, 15?, which has the don’t care conditions d?w,x, y,z? ? ??0,2,5?. ",L3 – Apply,Simplify
+234,Implement the Boolean function with Multiplexer. ,L3 – Apply,Implement
+235,What is Gray code? Design a 4 bit Gray to binary code converter. ,L6 – Create,Design
+236,What is Priority encoder? How it works? ,L2 – Understand,Explain
+237,Briefly explain about the Look Ahead Carry Adder. ,L2 – Understand,Explain
+238,Design a combinational circuit for 3 bit Subtractor,L6 – Create,Design
+239,Use Quine-Mcclusky principle to simplify the following expression and implement using logic gates. ,L3 – Apply,"Implement, Simplify"
+240,Implement Equality and Inequality detector using NAND gate,L3 – Apply,Implement
+241,What is the function of an image sensor ?,L1 – Remember,Define
+242,State Power Law Transformations,L1 – Remember,State
+243,Find the value of the masked pixel after a 5X5 median filter.,L3 – Apply,Find
+244,"Discrete Fourier transform performed for the image f(m,n) is given below. What will be the value of F(0,0)?",L3 – Apply,Apply
+245,"For the Image segment is shown below Compute D4,D8 and Dm distance between the pixel P and q for V={2,3}",L3 – Apply,Compute
+246,Define Contraharmonic mean filter.,L1 – Remember,Define
+247,Why impulse noise is known as salt and pepper noise?,L2 – Understand,Explain
+248,Explain in detail about the visual perception of human Eye.,L2 – Understand,Explain
+249,How the sampling is done in the Image? With an example derive the Fourier Transform of the sampled function.,L4 – Analyze,Derive
+250,Explain in detail about the different type of filtering technique used in image enhancement.,L2 – Understand,Explain
+251,Analyse 3x3 mean filter in the frequency domain and prove that it behaves like a low-pass filter.,L4 – Analyze,"Analyze, Prove"
+252,Factorize the matrix A into UVT using SVD ,L3 – Apply,Factorize
+253,Let X be a random variable taking on a finite number of values. What is the (general) inequality relationship of H(X) and H(Y ) if Y = 2X ?,L2 – Understand,Explain
+254,"Prove that the information measure is additive: the information gained from observing the combination of N independent events, whose probabilities are pi for i = 1to Nis the sum of the information gained from observing each one of these events separately and in any order.",L4 – Analyze,Prove
+255,Differentiate Shannon-Fano codes and Huffman codes and its importance in noise less channel,L4 – Analyze,Differentiate
+256,Write the expression to find the channel capacity from the information of the communication channel.,L1 – Remember,State
+257,"Consider a 26-key typewriter, If pushing a key result in printing the associated letter, what is the capacity C in bits?",L3 – Apply,Calculate
+258,Define distortion between sequences in the rate distortion theory,L1 – Remember,Define
+259,"Let Pr{X = 1} = p, Pr{X = 0} =1-p , and let Y = X + Z , where Z is uniform over the interval [0, a] , a > 1 , and Z is independent of X . Calculate I(X; Y ) = H(X) - H(X|Y )",L3 – Apply,Calculate
+260,Mention the advantages of using Gaussian channels with feedback.,L2 – Understand,Explain
+261,Write any five application of Channel Coding Techniques in the communication Channel.,L1 – Remember,State
+262,Sketch the block diagram of Turbo code in communication channel,L3 – Apply,Apply
+263,"Find the entropy rate of the Markov chain associated with a random walk of a king on the 3 × 3 chessboard. What about the entropy rate of rooks, bishops and queens? There are two types of bishops.",L3 – Apply,Find
+264,"Let X , Y and Z be joint random variables. Prove the following inequalities and find conditions for equality.",L4 – Analyze,Prove
+265,Compare the Huffman coding and Shannon – Fano coding algorithms for data compression. ,L4 – Analyze,Compare
+266,"Find the compact code for every symbols if the probability  distribution is {0.3, 0.25, 0.2,0.12, 0.08, 0.05}, Calculate entropy of the source, Average length of the code, efficiency and redundancy of the code",L3 – Apply,"Calculate, Find"
+267,A discrete memory less source emits a sequence of statistically independent find the minimum length required to provide code words for all sequences with three or fewer ones. and Calculate the probability of observing a source sequence for no code word has been assigned.,L3 – Apply,"Calculate, Find"
+268,Use Chebyshev's inequality to bound the probability of observing a source sequence for which no code word has been assigned. Compare this bound with the actual probability computed in part calculating the probability.,L4 – Analyze,Compare
+269,"Find the channel capacity of the following discrete Memory less channel Where Pr{Z = 0}= Pr{Z = a} =1/2. The alphabet for x is X = {0, 1}. Assume that Z is independent of X. Observe that the channel capacity depends on the value of a:",L3 – Apply,Find
+270,List the new ideas used by Shannon to prove that information can be sent reliably over a channel at all rates up to the channel capacity by explaining the converse to channel coding theorem in the channel.,L2 – Understand,Explain
+271,"Consider a constant signal V in the presence of iid observational noise {Zi}. Thus Xi = V + Zi, where V~N(0,S) , and Zi are iid ~N(0,N) . Assume V and {Zi} are independent. Does {Xi} have an AEP? Discuss with necessary derivation",L4 – Analyze,Analyze
+272,Prove the proof that the capacity of a Gaussian channel in converse to the coding theorem for Gaussian channels with power constraint.,L4 – Analyze,Prove
+273,Write your understanding about Reed-Solomon Codes. Discuss the polynomial function performed using Reed-Solomon Codes and find the inverse of the same function.,L4 – Analyze,Analyze
+274,With an detailed example explain how LDPC Codes is used as the Channel coding technique.,L2 – Understand,Explain
+275,With an detailed example explain how TCM Codes is used as the Channel coding technique.,L2 – Understand,Explain
+276,Suggest the best coding technique to Construct a communication channel without noise. Mention which channel will you select for attaining maximum capacity. Justify your answer with an example of your choice. ,L6 – Create,Construct
+277,Define Programming Paradigm and list its types.,L1 – Remember,"Define, List"
+278,What are the guidelines for creating variable names in C?,L1 – Remember,Define
+279,What is the correct way to declare a constant in C?,L1 – Remember,Define
+280,What is the purpose of escape sequence?List four escape sequence with an example.,L2 – Understand,Explain
+281,Write a program to read a positive number and perform multiplication by 16 without ‘*’ operator,L3 – Apply,"Implement, Perform"
+282,Evaluate the output of the code by simplifying step by step according to precedence and associativity,L3 – Apply,Apply
+283,What will be output of the following C code? Give reason.,L3 – Apply,Apply
+284,An array of size 15 is declared in a C program .The memory location of the first byte of the array is 2000.Explain what will be the location of the 13th element of the array?,L3 – Apply,Apply
+285,Differentiate logical operators and bitwise operators in C with suitable examples.,L4 – Analyze,Differentiate
+286,"Write a C program to categorize a bowler of a cricket team by reading the bowling speed. The bowler is a very slow bowler when the bowling speed is less than equal to 90kmph, slow for 91 to 100 kmph, medium  fast when greater than equal to 140kmph.",L3 – Apply,Implement
+287,In what situations a switch case is used instead an else-if ladder?  Provide an example to illustrate it?,L4 – Analyze,Analyze
+288,Write a C program to read a character data type value named ‘monsoon’ that prints the following using a menu driven statement.,L3 – Apply,Implement
+289,Write a C program for a cloth shop to provide discount for the first 50 customers,L3 – Apply,Implement
+290,List the difference between entry control and exit control loops in C. Give example for each.,L4 – Analyze,Analyze
+291,Explain about the various jump statements available in C with examples.,L2 – Understand,Explain
+292,Tabulate the  Precedence and Associativity of operators in C.,L1 – Remember,State
+293,What is the limitation of getting string input using scanf(“%s”) write any two ways to overcome it.,L2 – Understand,Explain
+294,Write the syntax for calloc and provide an example stating the purpose.,L2 – Understand,Explain
+295,Differentiate between absolute and secondary instruments.,L4 – Analyze,Differentiate
+296,Write the advantages and disadvantages of Hay’s bridge.,L1 – Remember,State
+297,List the sources of errors in a Wheatstone bridge that may affect its precision while measuring medium range Resistances.,L1 – Remember,List
+298,A PMMC instrument has a coil resistance of 100? and gives a full scale deflection (FSD) for  a current of 50µA. determine the value of shunt resistance required if the instrument is to be employed as an ammeter with a FSD of 5A.,L3 – Apply,Determine
+299,List the sources of error in Electrodynamometer Wattmeters.,L1 – Remember,List
+300,"i) With neat sketch explain the principle, construction and operation of permanent magnet moving coil instruments and derive its torque equation. ii) The inductance of a moving-iron ammeter with a full-scale deflection of 90° at 1.5 A is given by L = (200 + 40? - 4?2 -?3) ?H where ? is the deflection in radian from the zero position. Estimate the angular deflection of the pointer for a current of 1 A.",L3 – Apply,"Derive, Calculate"
+301,"i) Explain the measurement of self-inductance using Anderson’s bridge circuit. List its advantages and disadvantages. ii) The four arms of a bridge are connected as follows: Arm AB: A capacitor C1 with an equivalent series resistance r1 Arm BC: A noninductive resistance R3 Arm CD: A noninductive resistance R4 Arm DA: A capacitor C2 with an equivalent series resistance r2 in series with a resistance R2 A supply of 500 Hz is given between terminals A and C and the detector is connected between nodes B and D. At balance, R2 = 5 ?, R3 = 1000 ?, R4 = 3000 ?, C2 = 0.3 ?F and r2 = 0.25 ?. Calculate the values of C1 and r1, and also dissipation factor of the capacitor.",L3 – Apply,Calculate
+302,"i) Describe the constructional details of an electrodynamometer-type wattmeter. Comment upon the shape of scale when spring control is used. ii) List the different methods available for High resistance measurement and its application. With neat sketch, explain any one method of your choice.",L2 – Understand,"Explain, Describe"
+303,"i) With neat sketch explain the principle, construction and operation of any one type of moving iron instruments and derive its torque equation. ii) In the wheatstone bridge, the value of resistance of various arms are P=1000 ?, Q= 100?, R=2005? and S=200?. The battery has an emf of 5V and negligible internal resistance. The galvanometer has a current sensitivity of 10 mm/µA and internal resistance of 10?. Calculate the deflection of galvanometer and the sensitivity of the bridge in terms of deflection per unit change in resistance.",L3 – Apply,"Calculate, Derive"
+304,"In a dynamometer wattmeter the M.C has 500 turns of mean diameter 30 mm. Estimate the torque if the axes of the field and the moving coils are at a) 60º b) 90º when the flux density produced by filed coils is 15x10-3 Wb/m2, the current in moving coil is 0.05A and the p.f is 0.866.",L3 – Apply,Calculate
+305,What is creeping error in an energy meter? What are its possible causes? How can it be compensated in an Induction type energy meter?,L2 – Understand,Explain
+306,List the advantages of instrument transformer.,L1 – Remember,List
+307,What is the limitation of ordinary potentiometer and how it can be eliminated by means of vernier potentiometer?,L1 – Remember,Recall
+308,List the different types of signal generator.,L1 – Remember,List
+309,Draw the block diagram of function generator,L2 – Understand,Explain
+310,With neat sketch explain the construction and working of single phase induction type energy meter. Draw and describe the relevant phasor diagram and derive how the number of revolutions in a single phase induction type energy meter is proportional to the energy consumed.,L3 – Apply,Derive
+311,"i) With neat block diagram, explain about signal generator. ii) With neat block diagram, explain about wave analyzer.",L2 – Understand,Explain
+312,Draw and explain the nature of equivalent circuit and corresponding phasor diagram of a potential transformer. Derive expressions for the corresponding ratio error and phase angle error.,L3 – Apply,Derive
+313,i) A basic slide-wire potentiometer has a working battery voltage of 3.0 volts with negligible resistance. The resistance of the slide-wire is 400 ? and its length is 200 cm. A 200-cm scale is placed along the slide wire. The slide-wire has 1 mm scale divisions and it is possible to read up to 1/5 of a division. The instrument is standardized with 1.018 volt standard cell with with sliding contact at the 101.8 cm mark on scale. Calculate (a) Working current (b) Resistance of series rheostat (c) Measurement range (d) Resolution of the instrument ii) Describe the construction and working of an ac coordinate–type potentiometer.,L3 – Apply,Calculate
+314,"A 1500/5 A, 50 Hz single-turn primary type CT has a secondary burden comprising of a pure resistance of 1.5 ?. Calculate flux in the core, ratio error and phase-angle error at full load. Neglect leakage reactance and assume the iron loss in the core to be 3 W at full load. The magnetizing ampere-turns is 150.",L3 – Apply,Calculate
+315,The inductance of a 25 A electrodynamic ammeter changes uniformly at the rate of 0.0035 mH/radian. The spring constant is 10-6N-m/radian. Determine the angular deflection at full scale.,L3 – Apply,Determine
+316,"Why should the pressure-coil circuit be made highly resistive, in electrodynamometer-type wattmeter?",L4 – Analyze,Analyze
+317,"A 230 V, 5 A energy meter on full load unity power factor test makes 60 revolutions in 360 seconds. Find the actual energy consumed at full load.",L3 – Apply,Determine
+318,Why should the secondary winding of a CT never be open circuited with its primary still energized?,L2 – Understand,Explain
+319,How can a dc potentiometer be used for calibration of voltmeter?,L2 – Understand,Explain
+320,What is distortion? List the different types of distortion.,L1 – Remember,"List, Recall"
+321,Write the application of digital LCR meter.,L2 – Understand,Explain
+322,What are the differences between dual trace and dual beam oscilloscopes?,L1 – Remember,Recall
+323,What is the purpose of digital data recording?,L1 – Remember,Recall
+324,Describe the constructional details of an repulsion-type moving iron instrument with the help of a neat diagram. Derive the equation for deflection if spring control is used and comment upon the shape of scale. A PMMC instrument has a coil of dimensions 15 mm × 12 mm. The flux density in the air gap is 1.8 × 10-3 wb/m2 and the spring constant is 0.14 × 10-6 N-m/rad. Determine the number of turns required to produce an angular deflection of 90° when a current of 5 mA is flowing through the coil.,L3 – Apply,"Determine, Derive"
+325,"Describe the working of Hay’s bridge for measurement of inductance. Derive the equations for balance and draw the phasor diagram under balanced condition. Explain how this bridge is suitable for measurement of high Q chokes? A sheet of Bakelite 4.5 mm 	thick is tested at 50Hz between electrodes 0.12m in diameter. The Schering bridge employs a std. air capacitor 	C2 of 106pF capacitance, a non-reactive resistance R4 of 1000/?	 ? in parallel with a variable capacitor C4, and a non-reactive variable resistance R3. Balance is obtained with C4=0.5µF and R3=260?. Calculate the capacitance, power factor and relative permittivity of sheet.",L3 – Apply,"Calculate, Derive"
+326,Describe the constructional details of an electrodynamometer-type wattmeter. Derive the expression for torque when an electrodynamometer-type wattmeter is used for measurement of power in ac circuits. Comment upon the shape of scale when spring control is used.,L3 – Apply,Derive
+327,A potential transformer with nominal ratio 1100/110 V has the following parameters: Primary resistance = 82 ? secondary resistance = 0.9 ? Primary reactance = 76 ? secondary reactance = 0.72 ? No load current = 0.02 a at 0.4 power factor Calculate  (a) phase angle error at no load (b) burden in VA at unity power factor at which phase angle error will be zero Derive expressions for the ratio error of Current Transformer.,L3 – Apply,"Calculate, Derive"
+328,A basic slide-wire potentiometer has a working battery voltage of 3.0 volts with negligible resistance. The resistance of the slide-wire is 400 ? and its length is 200 cm. A 200-cm scale is placed along the slide wire. The slide-wire has 1 mm scale divisions and it is possible to read up to 1/5 of a division. The instrument is standardized with 1.018 volt standard cell with with sliding contact at the 101.8 cm mark on scale. Calculate (a) Working current (b) Resistance of series rheostat (c) Measurement range (d) Resolution of the instrument Explain the working principle of a Crompton dc potentiometer with a suitable diagram.,L3 – Apply,Calculate
+329,What is wave analyzer? With neat sketch explain about heterodyne wave analyzer. List the application of wave analyzer. With neat sketch explain the principle of working of Q-meter.,L2 – Understand,Explain
+330,"With the help of a functional block diagram, describe the principle of operation of a digital multimeter. Explain the operation of digital frequency meter with neat diagram.",L2 – Understand,"Explain, Describe"
+331,Draw the block diagram of a digital storage oscilloscope and explain the different blocks. Explain about seven segment display.,L2 – Understand,Explain
+332,"Explain the basic components of a data logger. With your choice, also explain the application of data logger in industry. Explain about X-Y recorders.",L2 – Understand,Explain
+333,"In a dynamometer wattmeter the M.C has 500 turns of mean diameter 30 mm. Evaluate the torque if the axes of the field and the moving coils are at a) 60º b) 90º when the flux density produced by filed coils is 15x10-3 Wb/m2, the current in moving coil is 0.05A and the p.f is 0.866. A 1500/5 A, 50 Hz single-turn primary type CT has a secondary burden comprising of a pure resistance of 1.5 ?. Evaluate the flux in the core, ratio error and phase-angle error at full load. Neglect leakage reactance and assume the iron loss in the core to be 3 W at full load. The magnetizing ampere-turns is 150.",L5 – Evaluate,Evaluate
+334,Why is a minimum length of straight run of pipe required ahead of orifice plate?,L2 – Understand,Explain
+335,Define coefficient of discharge. Give its typical value for venturitube and flow nozzle.,L1 – Remember,Define
+336,What is a piezo ring? When it is used?,L1 – Remember,Recall
+337,List the four precautions to be taken during the installation of positive displacement flow meters.,L1 – Remember,List
+338,What are the methods available to extend the range of a rotameter? Give reason for the mostly preferred method.,L1 – Remember,Recall
+339,"i) Explain with sketches the different tappings used for orifice plates. ii) Determine the flow rate of water which passes through an orifice with the following specifications. D= 10 cm, d= 5 cm, h = 8 cm, Cd=0.6, ?m = 13.6 gm/cc and ?f= 1 gm/cc",L3 – Apply,Determine
+340,i) Derive the flow equation for non-compressible fluids in a pipe using Bernoulli’s theorem. ii) Describe the different ways of measuring the average velocity of fluid using pitot tube. List the advantages and disadvantages of pitot tube.,L3 – Apply,Derive
+341,i) Explain with a neat sketch the working of a reciprocating piston type positive displacement meter. ii) Explain the construction and working principles of Rotameter and derive the expression for the volume flow rate.,L3 – Apply,Derive
+342,"i) Explain the construction and working of rotating vane type inferential flow meter. List its advantages, disadvantages and applications. ii)  Explain with a neat sketch the working of an oval gear type positive displacement meter.",L2 – Understand,Explain
+343,Determine the volume flow rate of water through a pipe of 150 mm diameter when measured by (a) an orifice plate of size 75 mm dia and (b) Venturi tube of throat size 75 mm dia. The differential pressure recorded is 250 pa. Assume the density of water is 1000 kg/m3.,L3 – Apply,Determine
+344,"In a coriolis mass flow meter, the distance between two tube is 8 cm. The angular stiffness of the tube is 15 Nm/rad. When the tubes are vibrated at 60 Hz, the phase difference in the outputs of the vibration sensors is measured as 15 degrees. Find the mass flow rate.",L3 – Apply,Determine
+345,List any five factors to be considered for the selection of flowmeter.,L1 – Remember,List
+346,"In a Doppler type ultrasonic flowmeter, the transmitted frequency is 2500 KHz and the received frequency is 2496 kHz. The velocity of sound wave through the liquid is 1450 m/sec. if the angle between transmitted and received waves in 120º, find the flow velocity.",L3 – Apply,Determine
+347,What is the principle of laser Doppler anemometer.,L2 – Understand,Explain
+348,Define relative viscosity and dynamic viscosity.,L1 – Remember,Define
+349,With neat sketch explain the construction and principle of operation of any two types of viscometer.,L2 – Understand,Explain
+350,i) Describe the construction and working of thermal type flow meter. ii) How flow meters are calibrated using dynamic weighing method.,L2 – Understand,"Describe, Explain"
+351,"With relevant diagram and equation, explain the principle of operation of different types of Ultrasonic flow meter. Discuss the merits and demerits.",L2 – Understand,"Explain, Discuss"
+352,"i) With neat sketch, explain the construction and working of vortex shedding flow meter. ii) Explain about the different methods used for open channel flow measurement.",L2 – Understand,Explain
+353,The impeller in an angular momentum type mass flowmeter is rotated with a constant torque of 25 kgcm. If the radius of impeller is 10.2cm. find the speed of impeller in rpm for a mass flow rate of 40 kg/sec.,L3 – Apply,Determine
+354,Calculate the induced emf in an electromagnetic flow meter due to the flow of a conductive fluid in a pipe with inner diameter of 2.75 cm. The flux density B = 6 mV.sec/cm2 and volume flow rate Q = 2500 cm3/min.,L3 – Apply,Calculate
+355,List the four chambers that are used during the installation of variable head flow meters. Mention the conditions in which they are used.,L1 – Remember,"List, Mention"
+356,Analyze a comparative study of venture tube and dall tube.,L4 – Analyze,Analyze
+357,Give the specifications of turbine flowmeter.,L1 – Remember,Recall
+358,"Analyze, why does a rotameter scale generally start at 10% of maximum flow rate and not at 0%?",L4 – Analyze,Analyze
+359,Define polarization effect. Why it is negligible when a.c excitation is used in an EM flowmeter?,L1 – Remember,Define
+360,How is the mass flow rate of a solid material on a moving conveyor measured?,L2 – Understand,Explain
+361,Analyze the difference between viscosity and consistency.,L4 – Analyze,Analyze
+362,Define dew point. Give the simplified relation between dew point and relative humidity.,L1 – Remember,Define
+363,How the flammable liquids are classified by National Fire Protection Association (NFPA).,L4 – Analyze,Analyze
+364,Define safety instrumented systems.,L1 – Remember,Define
+365,"When a liquid with a specific gravity of 1.4 flows in a pipe (D=10.2 cm) at the rate of 0.012 m3/s through an orifice (Cd=0.6), the differential head measured in a mercury manometer is 18 cm. Find the diameter of the orifice. With neat sketch, explain about flow nozzle.",L3 – Apply,Determine
+366,"A venturi tube is to be fitted in a pipe of diameter 7.5 cm. The maximum flow rate of liquid (specific gravity 0.92) is 820 lpm. The upstream pressure is 4 kg/cm2. Find the throat diameter, if the maximum pressure drop is to be restricted to 5% of upstream pressure. Assume Cd as 0.9. With neat sketch, explain about smart flow transmitter.",L3 – Apply,Determine
+367,A rotameter plug has a volume of 42 cc and its maximum diameter is 2.4 cm. The density of the liquid is 885 kg/m3 and that of the plug material is 2650kg/m3. The pipe diameter is 2.54 cm. Find the pressure drop across the rotameter. Explain with necessary diagrams the operation and specifications of an oval gear flow meter.,L3 – Apply,Determine
+368,Explain the principle of operation and analyze the signal conditioning circuits of a Coriolis mass flowmeter. Describe the working of a rotating vane type inferential meter.,L4 – Analyze,Analyze
+369,Describe the principle of operation of doppler type ultrasonic flowmeter. Analyze its relative merits and demerits when compared with the other category of ultrasonic flowmeter. Analyze how a triangular weir and rectangular channel is used for open channel flow measurement.,L4 – Analyze,Analyze
+370,Describe the working principle and analyze the characteristics of a vortex shedding flowmeter. Draw the sketch of a target flow meter and analyze its salient features.,L4 – Analyze,Analyze
+371,Describe the method of viscosity measurement using Saybolt viscometer and ultrasonic viscometer. Explain any one method used for the measurement of moisture content in solids.,L2 – Understand,"Explain, Describe"
+372,Describe the working of a psychrometer. Also mention the uses of a psychrometric chart. Explain about piezoelectric hygrometer for the measurement of relative humidity.,L2 – Understand,"Explain, Describe"
+373,"With neat sketch, explain the major parts of pressure relief valve. Explain the different types of electrical hazards and methods to overcome the hazards.",L2 – Understand,Explain
+374,Briefly explain about reliability and risk analysis. Differentiate pressure safety valve and pressure relief valve.,L4 – Analyze,Differentiate
+375,"The coefficient of discharge of an orifice plate is to be estimated by measuring the flow rate of water in the same pipe using a magnetic flowmeter. With the flux density at 0.8 Wb/m2, the output of the magnetic flowmeter was 40 mV. At the same time, the pressure drop across the orifice plate was measured as 0.312 kg/cm2. The diameter of orifice plate is 2.5 cm and pipe diameter is 5 cm. Evaluate Cd. If a self-excited transit-time ultrasonic flow meter (with two pairs of transmitter/receiver), the beam path is inclined at an angle of 50 degrees to the flow direction and the path length is 168 mm. If the pulse repetition frequencies are 78000 Hz and 78035 Hz, evaluate the volumetric flow rate.",L5 – Evaluate,Evaluate
+376,Find the Yager’s complement for   for,L3 – Apply,Determine
+377,Define fuzzy relation with the help of a suitable example.,L1 – Remember,Define
+378,Define fuzzy aggregation.,L1 – Remember,Define
+379,List two advantages and two applications of FLC scheme.,L1 – Remember,List
+380,List the types of membership function with suitable diagram.,L1 – Remember,List
+381,"Find the fuzzy cardinality and scalar cardinality of a fuzzy set A whose membership function is given by Define the following with respect to fuzzy set theory: Support, ?-cut, Level set, Height, Scalar cardinality and Fuzzy cardinality.",L3 – Apply,Determine
+382,"Find the max-min and max-product composition of A and B where                                            A=    and               B= The fuzzy relation ‘R’ is defined as follows:	          (5)                          R(X1, X2, X3) =                       where X1= {a,b,c}; X2={s,t}; X3=  {x,y}. Find the cylindrical extension of [R1, 2and [R1, 3",L3 – Apply,Determine
+383,"With neat block diagram, briefly explain the components of Fuzzy Logic Control scheme. Also draw the flow chart of FLC. Prove that Sugeno and Yager’s complement are involutive",L2 – Understand,Explain
+384,"With neat sketch, explain about TSK model. With neat sketch, explain about adaptive fuzzy systems",L2 – Understand,Explain
+385,"Illustrate the ‘fuzzification’ and ‘defuzzification’ procedures used in the design of FLC scheme, with the help of a case study.",L3 – Apply,Apply
+386,Define the following: i) Limit cycle ii) Jump resonance,L1 – Remember,Define
+387,What is Input and Output Multiplicities?,L1 – Remember,Recall
+388,List the steps involved to find the stability of non-linear using Krasovskii’s method.,L3 – Apply,Determine
+389,Define i) Phase Trajectory ii) Phase Portrait,L1 – Remember,Define
+390,List any four applications of chaos.,L1 – Remember,List
+391,Given =;    X(0) =  Find the free response of the system using Similarity Transformation Approach.,L3 – Apply,Determine
+392,Find the forced response of the system and  where                 A = ;    B =  and   The system is excited with unit step input. Assume that the initial conditions are 0 (zero).,L3 – Apply,Determine
+393,"Construct the phase plane trajectories for the system shown in Figure (1) with ideal relay as the non-linear element, using isoclines graphical method.  [Take r = 5, M = 1,                                                  Figure 1: Non-linear system with ideal relay",L3 – Apply,Apply
+394,"For the system shown in Figure (2), comment on the stability using describing function method, when K=1                                                Figure 2: Third order unity feedback system with saturation amplifier",L3 – Apply,Apply
+395,Sketch the model structure for NARX model.,L2 – Understand,Explain
+396,List any four applications of chaos theory.,L1 – Remember,List
+397,"Analyze the bifurcation behavior of the system, .",L4 – Analyze,Analyze
+398,What are the two assumptions made on Jacobi method?,L1 – Remember,Recall
+399,List the properties of Eigen Values.,L1 – Remember,List
+400,Analyze the bifurcation behavior of the following systems: (OR),L4 – Analyze,Analyze
+401,"i) For a given transfer function, find the state model",L3 – Apply,Determine
+402,ii)  Comment on the controllability and observability of the system represented by the following state model: =,L4 – Analyze,Analyze
+403,a. Derive the expression for Recursive Least Square (RLS) Algorithm. (OR),L3 – Apply,Derive
+404,i) Explain about Hammerstein and Wiener Model. ii) Explain about Gain Scheduling Control.,L2 – Understand,Explain
+405,"Comment on the stability of the Lorenz system represented by the following equations at critical point P1(0, 0, 0)",L4 – Analyze,Analyze
+406,List any four non-linear elements and also express their behavior in graphical form.,L1 – Remember,List
+407,Differentiate ‘Limit cycle’ and ‘Jump resonance’ in the case of non-linear system.,L4 – Analyze,Differentiate
+408,List the steps involved to find the stability of NLS using variable gradient method.,L3 – Apply,Determine
+409,Differentiate Absolute stability and Conditional stability.,L4 – Analyze,Differentiate
+410,Write the different models of nonlinear systems.,L1 – Remember,State
+411,Draw the general block structure model of Hammerstein and Wiener model.,L1 – Remember,Recall
+412,"Analyze the bifurcation behavior of the system,.",L4 – Analyze,Analyze
+413,Define the following:   a) Stabilizability  b) Detectability,L1 – Remember,Define
+414,Draw the state diagram for the state model of the system given below. =,L1 – Remember,State
+415,"If the system has a forcing function such that the non homogeneous equation is given by    where ‘’ is a unit step function, then find the value of  for the same initial conditions. (OR)",L3 – Apply,Determine
+416,Given =;    X(0)=  Find the free response of the system using Similarity Transformation Approach. Explain about Input and Output Multiplicities.,L3 – Apply,Determine
+417,"Construct the phase plane trajectories for the system shown in Figure (1) with ideal relay as the non-linear element, using analytical method.  [Take r=5, M=1,   Figure 1: Non-linear system with ideal relay (OR)",L3 – Apply,Apply
+418,Analyze the stability behavior of the following systems using Krasovskii’s method.  and    and A non-linear system is represented by the following equations:                    Comment on the stability using Liapunov’s function.,L4 – Analyze,Analyze
+419,Derive the expression for Recursive Least Square (RLS) Algorithm. (OR),L3 – Apply,Derive
+420,"With case study, explain how the non-linear model can be linearized. Explain about Gain Scheduling Control.",L2 – Understand,Explain
+421,"Investigate the stability of the system given below using Lorentz equations, at the two critical points P1 and P2 ; ; (OR)",L3 – Apply,Apply
+422,Explain in detail the chaotic behavior in a CSTR with the help of neat block diagram and relevant graphs. Analyze the bifurcation behavior of the following systems:,L4 – Analyze,Analyze
+423,"Obtain the state space representation of a system whose input-output relationship is given by the transfer function  = What is the need for linearization? With an example, explain how the nonlinear model can be linearized using Taylor series method. (OR)",L3 – Apply,Apply
+424,Comment on the controllability and observability of the system represented by the following state model. Develop a state model for a system with input and output related by the differential equation,L4 – Analyze,Analyze
+425,Consider a 3rd order unity feedback system (Figure 2) with a saturating amplifier having a gain ‘K’ in its linear region. Determine the largest value of ‘K’ for the system to stay in stable state.                                                         Figure 2: Third order unity feedback system with saturation amplifier Solve the equation by applying Jacobi method     Continue iterations until two successive approximations are identical when rounded to three significant digits.,L3 – Apply,"Determine, Solve"
+426,"Compare PMMC, MI and electrodynomomter type instruments.",L4 – Analyze,Compare
+427,List the different methods available for measurement of medium resistances.,L1 – Remember,List
+428,Write the merits and demerits of Anderson’s bridge.,L1 – Remember,State
+429,Define Phantom loading and creeping.,L1 – Remember,Define
+430,List the sources of errors in Electrodynamomter type wattmeter.,L1 – Remember,List
+431,"In a dynamometer wattmeter the moving coil has 500 turns of mean diameter 30mm. Estimate the torque if the axes of the field and the moving coil are at a) 60? b) 90?  when the flux density produced by field coils is 15x10-3 Wb/m2, the current in moving coil is 0.05A and the power factor is 0.866.",L3 – Apply,Calculate
+432,(i) With a neat diagram explain the construction and working of PMMC Instruments and derive its torque equation. Discuss the advantages and disadvantages. (ii) Derive the expression for bridge sensitivity for a Wheatstone bridge using equal arms.,L3 – Apply,Derive
+433,"(i) With a neat diagram explain the construction and working of Moving Iron Instruments and derive its torque equation. (ii) A sheet of Bakelite 4.5 mm thick is tested at 50Hz between electrodes 0.12m in diameter. The Schering bridge employs a std. air capacitor 	C2 of 106pF capacitance, a non-reactive resistance R4 of 1000/? ? in parallel with a variable capacitor C4, and a non-reactive variable resistance R3. Balance is obtained with C4=0.5µF and R3=260?. Calculate the capacitance, power factor and relative permittivity of sheet.",L3 – Apply,"Calculate, Derive"
+434,(i) With a neat diagram explain the construction and working of Electrodynamometer type wattmeter and derive an expression for the torque on a dynamometer ammeter in terms of the currents in the coils and the rate of change of mutual inductance with deflection. (ii) Discuss about the pressure coil inductance error and its compensation techniques,L3 – Apply,Derive
+435,(i) Explain the construction and operation of single phase energy meter. (ii) Discuss about the adjustments to be carried out in energy meter.,L2 – Understand,"Explain, Discuss"
+436,List the methods of measurement of resistance.,L1 – Remember,List
+437,A PMMC instrument has a coil resistance of 100 ? and gives a full scale deflection for a current of 500µA. Determine the value of shunt resistance required if the instrument is to be employed as an ammeter with a FSD of 5A.,L3 – Apply,Determine
+438,Draw the construction of single phase energy meter and list its parts.,L1 – Remember,List
+439,List the features of Low power factor wattmeter.,L1 – Remember,List
+440,A simple slide wire is used for measurement of current in a circuit. The voltage drop across a standard resistor of 0.1 ? is balanced at 70 cm. Find the magnitude of the current if the standard cell emf of 1.75 V is balanced at 50 cm.,L3 – Apply,Determine
+441,"With neat sketch, explain the construction and working of coordinate type a.c potentiometer. How is it standardized?",L2 – Understand,Explain
+442,"(i) With a neat diagram explain the construction and working of Electrodynamometer type instruments and derive its torque equation. (ii) In the Wheatstone bridge, the value of resistance of various arms are P=1000 ?, Q=100 ?, R=2005 ? and S=200 ?. The battery has an emf of 5V and negligible internal resistance. The galvanometer has the current sensitivity of 20 mm/µA and an internal resistance of 100 ?. Calculate the deflection of galvanometer and the sensitivity of the bridge in terms of deflection per unit change in resistance. (OR)",L3 – Apply,"Calculate, Derive"
+443,"(i) With a neat diagram explain the construction and working of Attraction type Moving Iron Instruments and derive its torque equation. (ii) A bridge consists of the following:  Arm ab- a choke coil having a resistance R1 and inductance L1.      Arm bc- a non-inductive resistance R3. Arm cd- a mica condenser C4 is series with a non-inductive resistance R4. Arm da- a non-inductive resistance R2. When this bridge is fed from a source of 500 Hz, balance is obtained under the following condition. R2= 2410 ?; R3=750 ?; C4=0.35 µF; R4= 64.5 ?. Calculate the resistance and inductance of the choke coil.",L3 – Apply,"Calculate, Derive"
+444,"(i) Explain the following errors in Electrodynamometer wattmeter and their methods of correction a) Pressure coil inductance b) Errors caused because of connections. (ii) An electrodynamometer type wattmeter has a field system which may be considered as long compared with the diameter of moving coil. The mean diameter of the moving coil is 30mm, and is wound with 500 turns. If the current through the moving coil is 50 mA and the wattmeter is measuring power flowing in a circuit having a power factor of 0.7, estimate the torque, if the axes of the field and the moving coils are at 90?. (OR)",L3 – Apply,Calculate
+445,"(i) Show that, in energy meter the number of revolution of the moving disc is proportional to energy consumed in an AC circuit in a given time. Also, give the adjustments to be carried out in energy meter. (ii) A 230V, single phase, watt hour meter has a constant load of 4 A passing through it for 6 hours at unity power factor. If the meter disc makes 2208 revolutions during this period, what is the meter constant in revolutions per kWh. Calculate the power factor of the load if the number of revolutions made by the meter are 1472 when operating at 230V and 5A for 4 hours.",L3 – Apply,Calculate
+446,Illustrate the procedure of standardization of the potentiometer with an example.,L2 – Understand,Illustrate
+447,Define transformation ratio and turns ratio.,L1 – Remember,Define
+448,What is the need for phase shifters in polar type A.C potentiometers?,L1 – Remember,Recall
+449,Write the principle of working of digital frequency meter?,L2 – Understand,Explain
+450,List the various types of digital voltmeter.,L1 – Remember,List
+451,Explain the basic principle of operation of a laboratory type dc potentiometer with a neat diagram.,L2 – Understand,Explain
+452,With suitable diagram explain the construction and working of Drysdale Polar type Potentiometer. Explain how an unknown voltage can be measured.,L2 – Understand,Explain
+453,Draw and explain the phasor diagram of a Current Transformer and also find (i) Ratio Error (ii) Phase angle error.,L3 – Apply,Determine
+454,"i) Explain the various application of Q-meter.                                                              ii) With neat sketch, explain about function generator",L2 – Understand,Explain
+455,Explain the following                                                                                                   Integrating type DVM Harmonic distortion analyzer,L2 – Understand,Explain
+456,What is instrument transformer? List the advantages of instrument transformer.,L1 – Remember,"List, Recall"
+457,What is X-Y recorder? How it is differ from X-t or a Y-t recorder.,L1 – Remember,Recall
+458,Define Percentage deviation and Deviation Ratio.,L1 – Remember,Define
+459,The self-capacitance of a coil is measured by a Q-meter. The circuit is set into resonance at 2MHz and the tuning capacitor is as value of 460 pF. The frequency is now adjusted to 4MHz and resonance conditions are obtained the tuning capacitor at 100 pF. Calculate the value of self-capacitance of the coil.,L3 – Apply,Calculate
+460,List the different types of distortion caused by amplifiers.,L1 – Remember,List
+461,"Explain the principle of working of Q-meter. Also, explain how the Q-meter can be used for the measurement of capacitance, self capacitance and effective resistance of the coil.",L2 – Understand,Explain
+462,"i) Draw and explain the phasor diagram of a Potential Transformer and also find (i) Ratio Error (ii) Phase angle error. ii) A Current Transformer has a single turn primary and a 200 turns secondary winding. The secondary winding supplies a current of 5A to a non-inductive burden of 1? resistance. The requisite flux is set up in the core by an mmf of 80 A. the frequency is 50 Hz and the net cross-section of the core is 1000mm2. Calculate the ratio and phase angle of the transformer. Also find the flux density in the core. Neglect the effects of magnetic leakage, iron losses and I2R losses.",L3 – Apply,"Calculate, Determine"
+463,"(i) With neat sketch, explain the basic components of a Magnetic Tape recorder used for instrumentation applications using direct recording techniques. (ii) With neat block diagram, explain the basic parts of the data logger.",L2 – Understand,Explain
+464,"i) With neat sketch, explain the operation of integrating type digital voltmeter. (ii) Draw and explain the operation of digital frequency meter.",L2 – Understand,Explain
+465,(i) What is Intermodulation distortion? Describe the working of an intermodulation distortion meter with the help of a block diagram. (ii) With neat sketch explain the functioning of function generator.,L2 – Understand,"Explain, Describe"
+466,The full scale deflection current of a meter is 1 mA and its internal resistance is 100 ?. This meter is to have full scale deflection when 100 V is measured. What is the value of series resistor to be used?,L3 – Apply,Apply
+467,Classify the resistances from the point of view of measurements.,L1 – Remember,Recall
+468,List the special features incorporated in an electrodynamometer type wattmeter so that it can be used for low power factor applications.,L1 – Remember,List
+469,"An energy meter is designed to make 100 revolutions of disc for one unit of energy. Calculate the number of revolutions made by it when connected to load carrying 40 A at 230 V and 0.4 power factor for an hour. If it actually makes 360 revolutions, find the percentage error.",L3 – Apply,"Calculate, Determine"
+470,The reading of polar type potentiometer are . Find the reactance of the coil.,L3 – Apply,Determine
+471,What is Instrument transformer? List the different types of instrument transformer.,L1 – Remember,"List, Recall"
+472,What principle is employed for the operation of a function generator?,L2 – Understand,Explain
+473,On what principle does a digital frequency meter operate?,L2 – Understand,Explain
+474,Will the waveform displayed on the CRT screen of a sampling oscilloscope be at a higher frequency than the actual input signal?,L2 – Understand,Explain
+475,"What is the difference between a strip chart recorder and an X-Y recorder? i) With a neat diagram explain the construction and working of Moving Iron Instruments and derive its torque equation. ii) A PMMC instrument has a resistance of 100? and FSD for a current of 400?A. A shunt arrangement is shown in Fig in order to have multi-range ammeters. Determine the various ranges to which the ammeter may be switch. (Assume R1=R2=R3=R4=0.001?) i) Derive the expression for bridge sensitivity of a Wheatstone bridge. Find also the expression for current through the galvanometer for a small unbalance. ii) A sheet of Bakelite 4.5 mm thick is tested at 50Hz between electrodes 0.12m in diameter. The Schering bridge employs a std. air capacitor C2 of 106pF capacitance, a non-reactive resistance R4 of 1000/? ? in parallel with a variable capacitor C4, and a non-reactive variable resistance R3. Balance is obtained with C4=0.5µF and R3=260?. Calculate the capacitance, power factor and relative permittivity of sheet. With neat sketch explain the construction of 1? energy meter with arrangements for friction compensation and phase angle error compensation. Also show that, in energy meter the number of revolution of the moving disc is proportional to energy consumed in an AC circuit in a given time. With a neat diagram explain the construction and working of Electrodynamometer type wattmeter and derive an expression for the torque on a dynamometer ammeter in terms of the currents in the coils and the rate of change of mutual inductance with deflection. Explain the construction and working of a co-ordinate type a.c potentiometer. How is it standardized? Explain how an unknown voltage can be measured with it. A Current Transformer has a single turn primary and a 200 turns secondary winding. The secondary winding supplies a current of 5A to a non-inductive burden of 1? resistance. The requisite flux is set up in the core by an mmf of 80 A. the frequency is 50 Hz and the net cross-section of the core is 1000mm2. Calculate the ratio and phase angle of the transformer. Also find the flux density in the core. Neglect the effects of magnetic leakage, iron losses and I2R losses. i) What is wave analyzer? With neat sketch explain about frequency selective wave analyzer. List the application of wave analyzer. ii) With neat sketch explain the principle of working of Q-meter and also list its application. i) List the different types of Digital Voltmeter. Explain integrating type digital voltmeter in detail. ii) Explain the operation of digital multimeter with neat diagram. i) With neat block diagram, explain the function of each block in digital storage oscilloscope. ii) With neat sketch, explain about dual beam oscilloscope. i) What are the basic components of a magnetic tape recorder? With neat diagram, explain its operation. ii) With neat sketch, explain the function of data logger.",L4 – Analyze,Analyze
+476,"i) In a dynamometer wattmeter the moving coil has 500 turns of mean diameter 30mm. Estimate the torque if the axes of the field and the moving coil are at a) 60? b) 90? when the flux density produced by field coils is 15x10-3 Wb/m2, the current in moving coil is 0.05A and the power factor is 0.866.",L3 – Apply,Calculate
+477,"ii) An electrically deflected CRT has a final anode voltage of 2000 V and parallel deflecting plates 1.5 cm long and 5mm apart. If the screen is 50 cm from the centre of deflecting plates, find a) beam speed, b) the deflection sensitivity of the tube, and c) the deflection factor of the tube.",L3 – Apply,Determine
+478,"The inductance of a moving iron instrument is given by L = (10 + 5? – ?2) ?H, where ? is the deflection in radian from zero position. The spring constant is 12 x 10–6 Nm/rad. Estimate the deflection for a current of 5A.",L3 – Apply,Calculate
+479,List the methods of measurement of high resistance.,L1 – Remember,List
+480,"In electrodynamometer wattmeter, how the errors caused because of connection and in what way it can be eliminated?",L2 – Understand,Explain
+481,List the sequence of adjustments carried out in energy meter.,L1 – Remember,List
+482,The resistance of the basic slide wire is 400? and its length is 200 cm. The instrument is standardized with an emf of 1.018V with sliding contact at 101.8 cm mark on scale. Calculate the working current.,L3 – Apply,Calculate
+483,Differentiate Current and Potential transformer.,L4 – Analyze,Differentiate
+484,Define Intermodulation distortion (IMD).,L1 – Remember,Define
+485,What is auto ranging and auto polarity in digital multimeter.,L1 – Remember,Recall
+486,"If the bandwidth of an oscilloscope is given as direct current to 10 MHz, what is the fastest rise time a sine wave can be accurately reproduced by the instrument?",L3 – Apply,Apply
+487,Mention the advantages of Magnetic tape recorders.,L1 – Remember,Mention
+488,i) With a neat diagram explain the working of Moving coil Instruments and derive its torque equation.,L3 – Apply,Derive
+489,"ii) Derive the torque equations of electrodynamometer type instruments. i) With neat sketch, explain the working of Anderson’s bridge. Derive the equations of balance. ii) In the Wheatstone bridge, the value of resistance of various arms are P=1000 ?, Q=100 ?, R=2005 ? and S=200 ?. The battery has an emf of 5V and negligible internal resistance. The galvanometer has the current sensitivity of 20 mm/µA and an internal resistance of 100 ?. Calculate the deflection of galvanometer and the sensitivity of the bridge in terms of deflection per unit change in resistance.",L3 – Apply,"Calculate, Derive"
+490,"With neat sketch explain the construction of electrodynamometer type wattmeter. Derive the expressions for torque when the instrument is used on ac. List the errors caused in electrodynamometer type wattmeter. i) Draw the phasor diagram of energy meter. Also show that, in energy meter the number of revolution of the moving disc is proportional to energy consumed in an AC circuit in a given time. ii) A 230V, single phase, watt hour meter has a constant load of 4 A passing through it for 6 hours at unity power factor. If the meter disc makes 2208 revolutions during this period, what is the meter constant in revolutions per kWh. Calculate the power factor of the load if the numbers of revolutions made by the meter are 1472 when operating at 230V and 5A for 4 hours.",L3 – Apply,"Calculate, Derive"
+491,"With neat sketch, explain the construction and working of polar type a.c potentiometer. How is it standardized? What are the functions of the transfer instrument   and the phase shifting transformer? Explain how an unknown voltage can be measured by using this potentiometer. Draw and explain the phasor diagram of a Currentl Transformer and also find (i) Ratio Error (ii) Phase angle error.",L3 – Apply,Determine
+492,i) What is wave analyzer? With neat sketch explain about heterodyne wave analyzer. List the application of wave analyzer.,L2 – Understand,Explain
+493,ii) With neat sketch explain the principle of working of Function generator. i) List the different types of Digital Voltmeter. Explain ramp type digital voltmeter in detail. ii) Explain the operation of digital frequency meter with neat diagram.,L2 – Understand,Explain
+494,"i) With neat block diagram, explain the function of each block in dual beam type oscilloscope.",L2 – Understand,Explain
+495,"ii) Derive an expression for electrostatic deflection of a CRO. i) What is X-Y recorder? How it is differ from X-t or a Y-t recorder? With neat diagram, explain the working of X-Y recorder. ii) With neat sketch, explain the principle of digital data recording.",L3 – Apply,Derive
+496,"i) A current transformer with a bar primary has 300 turns in its secondary winding. The resistance and reactance of the secondary circuit are 1.5? and 1.0? respectively including the transformer winding. With 5A current flowing in the secondary winding, the magnetizing mmf is 100A and the iron loss is 1.2 W. determine the ratio and phase angle errors.",L3 – Apply,Determine
+497,ii) The inductance of a 25A electrodynamic ammeter changes uniformly at the rate of 0.0035 µH/degree. The spring constant is 10–6 Nm/degree. Determine the angular deflection at full scale.,L3 – Apply,Determine
+498,Convert the following numbers into binary: (a) 123610    (b) 12.DA16,L3 – Apply,Apply
+499,Design an EX-OR gate using NOR gate.,L6 – Create,Design
+500,How do we select coding techniques?,L2 – Understand,Explain
+501,Show how final carry is generated for a parallel adder when two numbers added are A: 1111 and B: 0001.,L3 – Apply,Apply
+502,Implement the full subtractor using decoder.,L3 – Apply,Apply
+503,"Design a Multiplexer for the following Boolean function F(A,B,C,D)=?m (1,3,4,11,12,13,14,15)using i) 8x1 Multiplexer and ii) 4x1 Multiplexer.",L6 – Create,Design
+504,"i) Reduce the switching function F(A,B,C,D)= ?m (5,6,7,12,13)+ ?d(4,9,14,15) using K-Map.",L3 – Apply,Apply
+505,ii) Simplify the following Boolean expression Y= (A+B) (A(B+C))+A(B+C) and realize the logic diagram using NAND and NOR gate.,L3 – Apply,Apply
+506,"i) Simplify the following Boolean function using tabulation method. F(A,B,C,D)=?m (0,1,3,4,5,7,10,13,14,15) ii) Simplify the following Boolean function using K-Map                         F(A,B,C,D)=?m (0,1,3,4,5,7,10,13,14,15)",L3 – Apply,Apply
+507,i) Design a 4-bit Magnitude Comparator.,L6 – Create,Design
+508,ii) Design a 4-bit Gray-to Binary Code Converter.,L6 – Create,Design
+509,i) Design a 4-bit Binary to BCD code converter.,L6 – Create,Design
+510,ii) Explain the working of BCD Adder with neat diagram.,L2 – Understand,Explain
+511,Convert the D Flip-flop to T Flip-flop,L3 – Apply,Apply
+512,"In sequential circuit, why the state reduction and state assignment are necessary?",L1 – Remember,State
+513,List the steps involved for designing synchronous sequential circuits.,L1 – Remember,List
+514,List the advantages of PLDs over fixed function ICs.,L1 – Remember,List
+515,What is volatile and non-volatile memory? Give example.,L1 – Remember,Recall
+516,Design a 3-bit synchronous up-down counter using JK flip flops and explain its operation with timing diagram.,L6 – Create,Design
+517,Design a sequential circuit to detect the sequence 1010 using JK Flip flops that is required to produce an output 1 every time the desired sequence is detected and 0 at all other times (overlapping is permitted).,L6 – Create,Design
+518,Design a sequential circuit with JK flip flop to satisfy the following state equations. A(t+1) = A’B’C + A’B’C+ACD+AC’D’ B(t+1) = A’C + CD’ +A’BC’  C(t+1)  = B D(t+1)=D’,L6 – Create,Design
+519,"Implement the following Boolean functions with a PLA.                                         (16)   F1(A,B,C,D)=?(0, 1, 2,4,6) F2(A,B,C,D)=?(0, 2, 5, 7)                                                                 F3(A,B,C,D)=?(1, 3,6)                                                                 F4(A,B,C,D)=?(1, 3,6, 7)",L3 – Apply,Apply
+520,"i) With neat sketch, explain about static RAM cell and bipolar RAM cell. ii) Write the VHDL code for Full Adder.(8)",L2 – Understand,Explain
+521,Convert the following numbers into decimal: (a) 33168    (b) D916,L3 – Apply,Apply
+522,Simplify the following Boolean expression: F=x’ + xy + xz’ +xy’z’.,L3 – Apply,Apply
+523,Implement a full adder in Sum of Product form.,L3 – Apply,Apply
+524,"Give the relation between carry generate, carry propagate, sum and carry-out of a carry look ahead adder.",L1 – Remember,Recall
+525,Convert a SR flip flop into a D flip flop.,L3 – Apply,Apply
+526,Compare Moore and Mealy model.,L4 – Analyze,Compare
+527,Define critical and non-critical races with an example.,L1 – Remember,Define
+528,What are the basic building blocks of an ASM chart?,L1 – Remember,Recall
+529,What is meant by static and dynamic memories?,L1 – Remember,Recall
+530,"i) Simplify the following Boolean function using Quine McCluskey method. F(A,B,C,D)=?m (0,2,3,6,7,8, 10,12,13)",L3 – Apply,Apply
+531,"ii) Simplify the following SOP function using NAND gates.  F(A,B,C,D)=?m (0,1, 2,3,12,13,14,15) i) Find a minimal SOP representation for F(A,B,C,D, E)=?m (1, 4,6,10,20,22,24,26) +d(0,11,16,27) using K-map. Draw the circuit of the minimal expression using only NAND gates. ii) Simplify the following Boolean function i) Design a 2-bit Magnitude Comparator. ii) Implement the following Boolean function F(A,B,C,D)=?m (1,3,4,11,12,13,14,15) using 8 x 1 Multiplexer. i) Design a 4-bit Binary-to Gray Code Converter. ii) With neat sketch, explain the 4-bit carry look ahead adder. Design a sequential circuit with SR flip flop to satisfy the following state equations. A(t+1) = A’B’C + ACD+AC’D’ B(t+1) = A’C + CD’ +A’BC’  C(t+1) = B D(t+1) = D’ i) Design a synchronous BCD counter using JK flip flops. ii) Explain the operation of 4-bit universal shift register with neat block diagram. Design an asynchronous sequential circuit with two inputs D and G and with one output Q. whenever G is 1, input D is transferred to Q. When G is 0, the output does not change for any change in D. i) Draw the ASM chart for a sequence detector to detect the sequence 1010. It has an output 1 when the sequence is detected and 0 all other times. Overlapping is permitted ii) Draw the ASM chart for Mod-6 counter. Design a BCD to Excess-3 code converter and implement using suitable PLA. i) With neat sketch, explain about static RAM cell and bipolar RAM cell. ii) Write the VHDL code for Serial In Serial Out shift register.",L6 – Create,Design
+532,What are the corrections required to get high accuracy in U-tube manometer?,L1 – Remember,Recall
+533,What is ionization? What is the principle of operation of ionization? List the types of ionization gauges.,L2 – Understand,Explain
+534,What is known as angle of twist?,L1 – Remember,Recall
+535,How the elastic element is used for measurement of force. Give example.,L2 – Understand,Explain
+536,What are the common causes of vibration?,L1 – Remember,Recall
+537,How acceleration is measured using i) Seismic accelerometer and ii) Piezo-electric accelerometer.,L2 – Understand,Explain
+538,"(i) With neat sketch, explain any two types of thermal conductivity gauges. (ii) Explain about Mc Leod gauge.",L2 – Understand,Explain
+539,"(i) Explain the differential pressure measurement using an inclined well type, float manometer and micro manometers. (ii) Explain the different types of bourdon tubes used for pressure measurement.",L2 – Understand,Explain
+540,i) Explain the following electrical methods of force measurement                           Magnetoelastic load cell Pneumatic load cell,L2 – Understand,Explain
+541,ii) Explain how torque is measured using the following methods                             Optical torsion meter Feedback torque sensor,L2 – Understand,Explain
+542,i) With neat sketch explain the following                                                                   Centrifugal force type tachometer  Revolution counter and timer.,L2 – Understand,Explain
+543,ii) Explain how speed is measured using the following methods                              Eddy current or Drag-cup tachometer Inductive pick-up tachometer,L2 – Understand,Explain
+544,Give the limitations of mechanical methods of force measurement.,L1 – Remember,Recall
+545,Mention different methods of speed measurement.,L1 – Remember,Mention
+546,"How acceleration, velocity and displacement related?",L2 – Understand,Explain
+547,Define Baume scale and API scale.,L1 – Remember,Define
+548,Draw different types of bourdon tubes.,L2 – Understand,Explain
+549,i. Describe the working of capacitive type pressure gauge. ii. Describe the pressure measurement using ring balance manometer.,L2 – Understand,Describe
+550,i. Explain the construction details and principle of operation of magnetoelastic load cell. ii. Discuss in detail about feedback torque sensor based torque measurement. iii. Explain the working of pneumatic load cell. (OR),L2 – Understand,"Explain, Discuss"
+551,i. Explain in detail about DC and AC tachogenerators. ii. Describe the working of capacitive type tachogenerator. iii. Explain the working of stroboscope,L2 – Understand,"Explain, Describe"
+552,i. Describe the construction and working of piezo-electric type and LVDT type accelerometer. ii. Explain the working of seismic instruments as an accelerometer. (OR),L2 – Understand,"Explain, Describe"
+553,i. Describe the construction and working of pressure head type densitometers and float type densitometers. ii. Explain the working of bridge type gas densitometer and capacitance type densitometer.,L2 – Understand,"Explain, Describe"
+554,Why measurement of acceleration is preferred?,L2 – Understand,Explain
+555,What is the working principle of drag cup tachometer?,L2 – Understand,Explain
+556,How torque is measured using strain gauge type torque meter.,L2 – Understand,Explain
+557,How absolute pressure is measured using elastic type pressure gauge?,L2 – Understand,Explain
+558,What is corrugated diaphragm? Mention its advantages.,L1 – Remember,"Mention, Recall"
+559,How acceleration is measured using i) Strain gauge accelerometer and ii) Variable Reluctance accelerometer.,L2 – Understand,Explain
+560,"(i) With neat sketch, explain the Mc Leod gauges.",L2 – Understand,Explain
+561,(ii) Explain about Pirani gauge.,L2 – Understand,Explain
+562,"(i) Explain the differential pressure measurement using simple U-tube Manometer, Well-type manometer and ring balance manometers",L2 – Understand,Explain
+563,(ii) How pressure gauges are calibrated. With a neat diagram explain the calibration procedure and the precautions to be considered to minimize error during calibration.,L2 – Understand,Explain
+564,(iii) Describe the working of capacitive type pressure gauge.,L2 – Understand,Describe
+565,i) Explain the following force measurement  techniques                                         Pneumatic load cell Strain gauge load cell,L2 – Understand,Explain
+566,ii) Explain how torque is measured using the following methods                             Gravity balance method Mechanical Torsion meter,L2 – Understand,Explain
+567,i) With neat sketch explain the following                                                                   Slipping Clutch  type tachometer  Resonance or Vibrating-reed Tachometer.,L2 – Understand,Explain
+568,ii) Explain how speed is measured using the following methods                                DC Tachogenerator Hall effect tachometer,L2 – Understand,Explain
+569,Compare RTD & Thermistor.,L4 – Analyze,Compare
+570,Define Planck’s Radiation law.,L1 – Remember,Define
+571,State the principle of total radiation pyrometer.,L2 – Understand,Explain
+572,Define Viscosity and Relative Humidity.,L1 – Remember,Define
+573,List the advantages and disadvantages of Thermal conductivity humidity sensor,L1 – Remember,List
+574,Describe the construction and working of McLeod gauge. State its merits and demerits.,L2 – Understand,Describe
+575,i. With neat sketch explain the construction and working of Saybolt viscometer. State its merits and demerits. ii. With neat sketch explain the construction and working of Wet and Dry bulb Hygrometer. State its merits and demerits. (OR),L2 – Understand,Explain
+576,i. Explain in detail about Commercial type dew meter. State its merits and demerits. ii. Explain in detail about moisture measurement using thermal conductivity sensors. State its merits and demerits.,L2 – Understand,Explain
+577,i. Discuss about different sources of errors for filled in systems. How are they compensated? ii. Describe the construction and working of bimetallic thermometer. State its merits and demerits. (OR),L2 – Understand,"Describe, Discuss, Explain"
+578,i. Describe the construction and working of optical radiation pyrometer. State its merits and demerits. ii. Discuss in detail about ant two types of compensation methods used with thermocouple.,L2 – Understand,"Describe, Discuss"
+579,State the principle behind magneto elastic load cell.,L1 – Remember,State
+580,How an eddy current tachogenerator works?,L2 – Understand,Explain
+581,How components of seismic transducer should be selected for vibration measurement. Justify your answer.,L5 – Evaluate,Justify
+582,What is the principle behind constant volume hydrometer?,L2 – Understand,Explain
+583,List the advantages and disadvantages of microwave moisture meters.,L1 – Remember,List
+584,What are the factors to be considered while selecting the humidity sensor?,L1 – Remember,Recall
+585,How thermocouple output gets modified when the cold junction temperature either increases or decreases.,L2 – Understand,Explain
+586,What are bolometers?,L1 – Remember,Recall
+587,How sensitivity of U-tube manometer can be increased?,L2 – Understand,Explain
+588,List the advantages and disadvantages of ionization gauge.,L1 – Remember,List
+589,Explain the construction and working of magneto elastic load cell and Piezo-electric load cell. How tachometers are classified. Describe the construction and working of any two types of tachometers.,L2 – Understand,"Explain, Describe"
+590,"Explain the working of  Seismic instruments as an accelerometer  LVDT accelerometer. With neat sketch, explain the construction ad working of bridge type gas densitometer and ultrasonic densitometer",L2 – Understand,Explain
+591,i) With neat sketch explain the construction and working of Rotameter type viscometer. ii) With neat sketch explain the construction and working of Dew cell. State its merits and demerits. i) With neat sketch explain the construction and working of Psychrometer. State its merits and demerits. ii) Explain in detail about moisture measurement using thermal conductivity sensors. State its merits and demerits.,L2 – Understand,Explain
+592,i) What are thermistors? How are they constructed? Discuss their resistance-temperature characteristics. ii) Discuss with an example how corrections are done in fully immersed thermometer and partially immersed thermometer. i) Describe the working principle of a disappearing filament type optical pyrometer with a neat sketch. What are limitations? How two color radiation optical pyrometer overcomes these drawbacks? ii) Explain in detail about the different laws of thermocouple.,L2 – Understand,"Explain, Describe, Discuss"
+593,"i) Explain with neat sketch the working of a Bourdon gauge. ii) Describe pressure measurement using ring balance manometer. iii) Describe the working of capacitive type pressure gauge. i) With neat sketch, explain about hot cathode ionization gauges. Also, list its drawbacks. ii) With neat sketch, explain about Pirani gauges iii) Describe the construction and working of thermal conductivity gauges.",L2 – Understand,"Explain, Describe"
+594,i) Explain the types of filled in system thermometers in detail and also discuss their sources of error and its compensation. ii)  Explain the function of dead weight tester. How it is used to calibrate the pressure gauges.,L2 – Understand,"Explain, Discuss"
+595,What is the primary use of Reynolds number for describing fluid flow?,L1 – Remember,Recall
+596,In what way Dall tube will differ from Venturi tube.  What are the factors to be considered for co-efficient of discharge?,L4 – Analyze,Analyze
+597,Compare rotameter with orifice.,L4 – Analyze,Compare
+598,State the features of coriolis mass flow meter.,L1 – Remember,State
+599,List the advantages and disadvantages of positive displacement meter.,L1 – Remember,List
+600,"A rotameter has an inclined taper angle of 9?, diameter of 2.54cm, density of plug= 2650 kg/m3, density of liquid=885 kg/m3, Cd=0.74. Find the volume of plug so that h=12 cm for a flow rate of 1x10-3 m3/s. Also find the change in pressure. Assume E=1 and plug diameter is 0.9 to 0.95D. Find the diameter of orifice required to get a pressure of 0.06 Kg/cm2 when Q=840 litres/min, D=7.5 cm, Cd=0.7 and density of liquid=900 Kg/m3.",L3 – Apply,Determine
+601,i. Explain the flow measurement by orifice plate. With the help of a sketch give their installation details. Draw different types of orifice plate and different types of tapings. State when they are preferred. ii. Derive the flow equation for non-compressible fluids in a pipe using Bernoulli’s theorem. (OR) i. With neat sketch explain about pitot tube. Also discuss the method of measurement of average velocity using pitot tube. ii. Explain the working principle of venturi tube with neat sketch.,L3 – Apply,Derive
+602,i. Describe the construction and working of reciprocating piston type meter and oval gear type meter. ii. List the factors to be considered during maintenance and installation of Quantity meter. (OR) i. Explain the construction and working of thermal type mass flow meter. ii. How flow meters are calibrated using dynamic weighing method.,L2 – Understand,"Explain, Describe"
+603,Explain the flow measurement by orifice plate. With the help of a sketch give their installation details. Draw different types of orifice plate and different types of tapings.,L2 – Understand,Explain
+604,Derive the flow equation for non-compressible fluids in a pipe using Bernoulli’s theorem.,L3 – Apply,Derive
+605,Describe the construction and working of Ultrasonic flowmeter,L2 – Understand,Describe
+606,"Determine the velocity of flow in an electromagnetic flow meter for the following conditions. Flux density in the liquid is 0.08 weber/m2, diameter of the pipe is 10 cm and the induced voltage in the electromagnetic flow meter is 0.2mV.",L3 – Apply,Determine
+607,What is Doppler Effect?,L1 – Remember,Recall
+608,What is differential pressure transmitter?,L1 – Remember,Recall
+609,How a nuclear level detection system works?,L2 – Understand,Explain
+610,What is the principle of displacer type level measurement?,L2 – Understand,Explain
+611,Describe the methods to measure the flow rate of solids with neat sketch.,L2 – Understand,Describe
+612,Explain ultrasonic flow meter in detail with its application. (OR) Explain the principle used in electromagnetic type flow meter with neat diagram circuit and write its advantages and limitations.,L2 – Understand,Explain
+613,i. Explain the level measurement using bubbler system in detail. What is the principle that allows floats to be used as level measuring? Explain any one continuous level measuring instrument. (OR) i. With neat diagram explain capacitive type and resistive type electrical methods of level measurements. ii. Briefly explain the air purge level measurement system and their advantages.,L2 – Understand,Explain
+614,Explain vortex shedding and Target flow meter in detail with its application.,L2 – Understand,Explain
+615,Explain the level measurement using bubbler system in detail.,L2 – Understand,Explain
+616,With neat diagram explain capacitive type and resistive type electrical methods of level measurements.,L2 – Understand,Explain
+617,With neat diagram explain about smart transmitter.,L2 – Understand,Explain
+618,Define Reynolds number.,L1 – Remember,Define
+619,Write the applications of head flow meters.,L2 – Understand,Explain
+620,State the principle of Nutating disc.,L2 – Understand,Explain
+621,Write the advantages and disadvantages of thermal mass flow meter.,L1 – Remember,State
+622,List any five factors to be considered for selection of flow meter.,L1 – Remember,List
+623,Write the advantages of Electromagnetic flow meter.,L1 – Remember,State
+624,State the principle of float type level gauge.,L2 – Understand,Explain
+625,What is transmitter? List its types.,L1 – Remember,"List, Recall"
+626,List the advantages and disadvantages of smart transmitter.,L1 – Remember,List
+627,Explain the flow measurement by orifice plate. With the help of a sketch give their installation details. Draw different types of orifice plate and different types of tapings. State when they are preferred. (OR) With neat sketch explain about Flow nozzle. Derive the flow equation for non-compressible fluids in a pipe using Bernoulli’s theorem.,L3 – Apply,Derive
+628,Describe the construction and working of reciprocating piston type meter and oval gear type meter. (OR),L2 – Understand,Describe
+629,Explain the construction and working principles of Coriolis Mass flow meter Explain the method of calibration of flow meter.,L2 – Understand,Explain
+630,With neat sketch explain the working principle of electromagnetic flow meter? Discuss the merits and demerits of different sources of magnetic field used in it. (OR),L2 – Understand,"Explain, Discuss"
+631,Describe the construction and working of vortex shedding flowmeter and target flowmeter.,L2 – Understand,Describe
+632,What are the different electrical methods used for measurement of liquid level. Explain capacitance types of level measurement. (OR),L2 – Understand,Explain
+633,Discuss the principle of operation of various schemes of hydrostatic type level measuring system.,L2 – Understand,"Discuss, Explain"
+634,Explain about 2-wire and 4-wire transmitter. How a smart transmitter works? (OR),L2 – Understand,Explain
+635,Explain about the working flow of electronic transmitter. Explain about pneumatic transmitter.,L2 – Understand,Explain
+636,"Determine the volume flow rate of water through a pipe of 150 mm diameter when measured by (a) an orifice plate of size 75 mm dia and (b) Venturi tube of throat size 75 mm dia. The differential pressure recorded is 250 pa. Assume the density of water is 1000 kg/m3. Given a beat frequency (?f) of 100 cps for an ultrasonic flowmeter, the angle () between the transmitters and receivers is 45° and the sound path (d) is 300 mm. Calculate the fluid velocity in m/sec. [Assume the ultrasonic transmitter is of single transducer assembly type].",L3 – Apply,"Calculate, Determine"
+637,Define Automation and Control?,L1 – Remember,Define
+638,List the features of I/O modules.,L1 – Remember,List
+639,Compare the different types of HART commands.,L4 – Analyze,Compare
+640,"With neat sketch, explain the architecture of industrial automation systems.",L2 – Understand,Explain
+641,Explain about Electromagnetic Flowmeter and RTD.,L2 – Understand,Explain
+642,"With neat sketch, explain the architecture of PLC.",L2 – Understand,Explain
+643,Give three examples of typical discrete input field devices and discrete output field devices.,L1 – Remember,Recall
+644,What is IOT and need of IOT in Industry?,L1 – Remember,Recall
+645,Explain the bottle filling operation by PLC programming.,L2 – Understand,Explain
+646,Explain about computer based measurement and control with case study.,L2 – Understand,Explain
+647,Consider any chemical plant and explain the role of DCS in controlling the plant in order to obtain the desired quality and quantity of the end product.,L3 – Apply,Apply
+648,Define Supervisory control.,L1 – Remember,Define
+649,List the features of HART communication protocol.,L1 – Remember,List
+650,Define transmitter. List its types.,L1 – Remember,"Define, List"
+651,List the system considerations for differential-pressure flow meter.,L1 – Remember,List
+652,What are the factors to be considered for choosing a right platform for IOT?,L1 – Remember,Recall
+653,List any four advantages of computers in measurement and control.,L1 – Remember,List
+654,Differentiate between analog and digital operation of a PLC.,L4 – Analyze,Differentiate
+655,List the programming methods of PLC.,L1 – Remember,List
+656,Distinguish between centralized control system and DCS.,L4 – Analyze,Distinguish
+657,Define Local Control Unit and Control Complexity Ratio.,L1 – Remember,Define
+658,i) Describe the components and architecture of SCADA with neat diagram. ii) With neat sketch explain the architecture of Industrial Automation Systems. i) With neat sketch explain about field bus architecture. ii) Compare HART commands.,L4 – Analyze,Compare
+659,i) Briefly explain about control valves.,L2 – Understand,Explain
+660,"ii) Explain about thyristor power controller. i) Explain any two electrical methods of level measurement. ii) Describe the construction and working of Ultrasonic flowmeter. With neat sketch explain about the five levels of automation hierarchy of computer based process control system. Explain about hardware for computer based process control system. i) With neat sketch, briefly explain the architecture of PLC. ii) Demonstrate how timers and counters are programmed in PLC? Illustrate with an example. Explain the operation of PLC by considering the example as mixer control problem. Also, explain about how to modify the operation. With neat sketch, explain about different types of redundant LCU architecture. Explain any one typical architecture used for operator interfaces at low level and high level.",L3 – Apply,Apply
+661,i) Explain the elevator control operation by PLC programming.,L2 – Understand,Explain
+662,ii) Consider any thermal plant and explain the role of DCS in controlling the plant in order to obtain the desired quality and quantity of the end product.,L3 – Apply,Apply
+663,Give five examples of typical discrete input field devices and discrete output field devices.,L2 – Understand,Explain
+664,"Write a LD program for the following statement. When I0 switch is high, Green light is in ON condition, when I1 is high, both Blue and Green light is in ON condition, when I0 and I1 is high, Red light is in ON condition.",L3 – Apply,Apply
+665,"How an on-delay timer circuit that uses a normally open, times closed (NOTC) contact works.",L2 – Understand,Explain
+666,Classify the PLC programming languages.,L1 – Remember,Recall
+667,What is input and output branching instructions? Give example.,L1 – Remember,Recall
+668,Answer the following with reference to the process control relay ladder diagram of Figure 1. a. When do the pressure switch contacts close? b. When do the temperature switch contacts close? c. How are the pressure and temperature switches connected with respect to each other? d. Describe the two conditions under which the motor starter coil will become energized. e. What is the approximate value of the voltage drop across each of the following when their contacts are open?           (1) Pressure switch           (2) Temperature switch           (3) Manual pushbutton,L2 – Understand,"Describe, Explain"
+669,"A. i) Explain the program and data file organization for the SLC 500 controller. ii) Design a PLC program and prepare a typical I/O connection diagram and ladder logic program for the following counter specifications.  (1) Counts the number of times a push button is closed. (2) Decrement the accumulated value of the counter each time a second push button is closed. (3) Turns ON a light anytime the accumulated value of the counter is less than 20. (OR) B. i) Draw a ladder diagram to justify a three-motor system having the following conditions: Motor 1 (M1) starts as soon as the start switch is on; after 10 seconds, M1 goes off and motor 2 (M2) starts. After 5 seconds, M2 goes off and M3 starts. After 10 seconds, M3 goes off. M1 starts and the cycle is repeated. ii) Explain the architecture of PLC with neat diagram.",L6 – Create,Design
+670,"i) Discuss the symbols used in both ladder diagram and function block diagram and explain the function of each symbol. ii) Write the structured text program for the ladder diagram shown in Fig:2 and also explain the operation. (OR) i) Explain about the sequence of events involved in a PLC scan cycle. ii) With an example, explain about sequential function chart programming. Fig:2",L2 – Understand,"Explain, Discuss"
+671,Compare PLC and SCADA.,L4 – Analyze,Compare
+672,What is networked control system? List its functions.,L1 – Remember,"List, Recall"
+673,Summarize the architecture parameter to be considered while selecting LCU?,L2 – Understand,Explain
+674,Define control complexity ratio.,L1 – Remember,Define
+675,Why is OPC needed?,L2 – Understand,Explain
+676,A. Describe the components and architecture of SCADA with neat diagram. (OR) B. Discuss the low and high level operator interfaces in DCS.,L2 – Understand,"Describe, Discuss"
+677,"With neat sketch, explain the systematic procedure for plant wide control system design. (OR) B. i) Compare standard and safety PLCs with regard to: a. Processors b. Input circuitry c. Output circuitry d. Power supplies ii) With your own example, explain the role of Internet of things in automation.",L4 – Analyze,Compare
+678,Define program scan.,L1 – Remember,Define
+679,List the potential benefits of SCADA.,L1 – Remember,List
+680,Design a PLC ladder diagram to indicate light is to go ON when a count reaches 23 and go OFF when a count reaches 31.,L6 – Create,Design
+681,What is the purpose of the move with mask (MVM) instruction?,L1 – Remember,Recall
+682,Draw the PLC ladder and its equivalent functional block diagram of an EX-OR gate.,L2 – Understand,Explain
+683,List the architecture parameter to be considered while selecting LCU.,L1 – Remember,List
+684,What is an operator interface? List its requirement.,L1 – Remember,"List, Recall"
+685,In what way safety PLC differs from conventional PLC. Justify.,L5 – Evaluate,Justify
+686,i) Explain the program and data file organization for the SLC 500 controller. ii) Discuss the I/O modules involved in PLC. Describe the components and architecture of SCADA with neat diagram.,L2 – Understand,"Explain, Describe, Discuss"
+687,i) Write a program to perform the following: a. Turn on pilot light 1 (PL1) if the thumbwheel switch value is less than 4. b. Turn on pilot light 2 (PL2) if the thumbwheel switch value is equal to 4. c. Turn on pilot light 3 (PL3) if the thumbwheel switch value is greater than 4. d. Turn on pilot light 4 (PL4) if the thumbwheel switch value is less than or equal to 4. e. Turn on pilot light 5 (PL5) if the thumbwheel switch value is greater than or equal to 4. ii) Write a program for the following: The temperature reading from a thermocouple is to be read and stored in a memory location every 5 minutes for 4 hours. The temperature reading is brought in continuously and stored in address N7:150. File #7:200 is to contain the data from the last full 4-hour period. i) Discuss the automatic bottle filling system with hardware and ladder diagram. ii) Write a PLC program for the following conditions: The oven is to maintain an average set point temperature of 600o F with a variation of about 1% between the off and on cycles.,L2 – Understand,Discuss
+688,"Figure 1 shows the sketch of a continuous filling operation. This process requires that boxes moving on a conveyor be automatically positioned and filled. Draw the ladder diagram and write its equivalent structured text program for the following sequence of operation for the continuous filling operation. • Start the conveyor when the start button is momentarily pressed. • Stop the conveyor when the stop button is momentarily pressed. • Energize the run status light when the process is operating. • Energize the standby status light when the process is stopped. • Stop the conveyor when the right edge of the box is first sensed by the photosensor. • With the box in position and the conveyor stopped, open the solenoid valve and allow the box to fill. Filling should stop when the level sensor goes true. • Energize the full light when the box is full. The full light should remain energized until the box is moved clear of the photosensor.  Fig:1 Draw the ladder diagram and write its equivalent instruction list program to operate a light according to the following sequence.  a. A momentary push button is pressed to start the sequence. b. The light is switched on and remains ON for 2 sec. c. The light is switched off and remains OFF for 2 sec. d. A counter is incremented after this sequence. e. The sequence then repeats for a total of 4 counts.            f. After the fourth count the sequence will stop and counter is reset.",L1 – Remember,"List, State"
+689,"i) Consider the operation of any industrial plant and explain the role of DCS in controlling the plant in order to obtain the desired quality and quantity of the end product. ii) Compare the different types of system architecture. i) Explain in detail about Local Control Unit (LCU). ii) With neat block diagram, explain about geographically distributed control configuration.",L4 – Analyze,Compare
+690,"i) Explain the role of networked control system with case study. ii) With neat sketch, explain about OLE for Process Control. i) With neat sketch, explain with an example the systematic procedure for plant wide control system design. ii) With your own example, explain the role of cloud computing in automation.",L2 – Understand,Explain
+691,i) Design a program that will implement the following arithmetic operation: • Use an MOV instruction and place the value 45 in N7:0 and 286 in N7:1. • Add the values together and store the result in N7:2. • Subtract the value in N7:2 from 785 and store the result in N7:3. • Multiply the value in N7:3 by 25 and store the result in N7:4. • Divide the value in N7:4 by 35 and store the result in F8:0. ii)  For the logic gate circuit shown in Figure 2. a. Determine the Boolean equation. b. Draw an equivalent ladder logic program and structured text program for the gate circuit.  Fig:2,L6 – Create,Design
+692,"Assess and critically evaluate various Engine and Chassis layouts, determine their characteristics, advantages and limitations.",L5 – Evaluate,"Evaluate, Assess"
+693,List the functions of the chassis frame. State the primary functions of a final drive. Define caster and camber. List the types of springs used in vehicle suspension systems. Define stopping distance. State two differences between cross-ply and radial tyres. List the components of a starting system. Name any one automotive sensor and state its function.,L1 – Remember,"Define, List, State"
+694,Explain the working principle of MPFI and GDI systems with neat sketches.,L2 – Understand,Explain
+695,"With a neat sketch, describe how CRDI improves fuel efficiency and emission control in CI engines. Describe the working of a simple torque converter with a neat sketch.",L2 – Understand,"Describe, Explain"
+696,"With a neat sketch, explain how a differential allows the outer and inner wheels to rotate at different speeds during a turn.",L2 – Understand,Explain
+697,"With a geometrical construction, derive an expression to satisfy the true rolling motion of a four-wheeler. With neat sketches, explain the function and working of a telescopic hydraulic damper. With a neat layout, discuss the function and advantages of a traction control system. Explain the construction details of a tyre using a labelled sectional view. Explain the construction and working of a lead–acid battery with chemical reactions. With a neat layout, describe a typical electric vehicle powertrain.",L3 – Apply,Derive
+698,"With a neat layout, evaluate the performance of steer-by-wire systems in autonomous vehicles.",L5 – Evaluate,Evaluate
+699,Assess and critically evaluate various Engine and Chassis layouts.,L5 – Evaluate,"Evaluate, Assess"
+700,Sketch a multi-plate clutch and identify its parts.,L1 – Remember,Identify
+701,"With neat sketches, explain the working principle of a four-stroke Compression Ignition engine. With a neat layout, describe the working principle of a Gasoline Direct Injection engine.",L2 – Understand,"Explain, Describe"
+702,"A vehicle has the following gear ratios: Find the speed of the vehicle at different gear ratios, assuming the engine speed is 3000 rpm and the tyre diameter is 0.6m.",L3 – Apply,Determine
+703,List the features of the spoked wheel.,L1 – Remember,List
+704,"With a neat illustration, explain the constructional details, working principle, advantages and applications of an Electric Power Assisted Steering system.",L2 – Understand,Explain
+705,"With neat sketches, explain the constructional details of any two front independent suspension systems.",L2 – Understand,Explain
+706,"With a neat layout, explain the constructional details, working principle, advantages and limitations of an Anti-lock Braking System.",L2 – Understand,Explain
+707,"Using neat sketches, compare and contrast the design features of a cross-ply and a radial-ply tyre.",L4 – Analyze,"Compare, Contrast"
+708,"A van travels with a velocity of 80 km/h on a road with a headwind of 40 km/h. If the same scenario is to be simulated inside a wind tunnel, what should be the freestream velocity of air? Illustrate the vehicle shape as the intersection of design and aerodynamics. List the add-on devices retrofitted in trucks to improve air flow characteristics.",L2 – Understand,Illustrate
+709,What is a coast-down test? Comment on the influence of rider's helmet design on air resistance. Compare and contrast between open circuit and closed return wind tunnels. State the need for flow visualization in wind tunnel testing.,L4 – Analyze,"Compare, Contrast"
+710,"With neat illustrations, explain the external air flow phenomenon of a passenger car.",L2 – Understand,Explain
+711,"A car with a mass of 1500 kg moves at a 90 km/h speed. Find the tractive force required by the vehicle if the coefficient of rolling resistance is 0.015, the drag coefficient is 0.3, the frontal area is 2.2 m², the air density is 1.225 kg/m³, and the angle of climb is 5°.",L3 – Apply,Determine
+712,"With a neat sketch, explain the shape optimization as a strategy for the aerodynamic development of a passenger car.",L2 – Understand,Explain
+713,"With neat sketches, explain the causes, effects and prevention of soiling in square back car's backlight.",L2 – Understand,Explain
+714,"With neat sketches, describe the relation of riding dynamics to the aerodynamics of a motorcycle.",L2 – Understand,Describe
+715,Obtain an expression from Bernoulli's equation to evaluate aerodynamic drag force.,L5 – Evaluate,Evaluate
+716,"Using suitable illustrations, describe the causes, effects, and preventive measures of the aerodynamic forces and moments.",L2 – Understand,Describe
+717,"With neat sketches and graphical illustrations, describe the various resistances to a vehicle's motion.",L2 – Understand,Describe
+718,"With relevant sketches, explain the generation and transfer of vortices around various rear geometries of a car.",L2 – Understand,Explain
+719,"With neat illustrations, explain the different types of detail optimization with examples.",L2 – Understand,Explain
+720,State the influence of rider clothing on air resistance.,L1 – Remember,State
+721,"With neat sketches, explain the different add-on devices incorporated into a truck and a trailer for drag reduction.",L2 – Understand,Explain
+722,"With a neat sketch, describe the optimization of the rear region of a bus for reduced drag.",L2 – Understand,Describe
+723,Design the power unit used in two-wheelers Analyze different frames used in two-wheelers Analyze the transmission system Analyze the suspension system used in two-wheelers Design three-wheelers for different application,L6 – Create,Design
+724,What is the function of an anti-freeze?,L1 – Remember,Recall
+725,What is the need for an antilock braking system? State the need for a final reduction in two-wheelers. List the features of a touring motorcycle. Define preventive maintenance.,L1 – Remember,"Define, List, State"
+726,"With a neat sketch, explain the constructional details and working principle of the four-cylinder inline engines.",L2 – Understand,Explain
+727,"With a neat sketch, describe the constructional details and working principle of an electronic ignition system.",L2 – Understand,"Describe, Explain"
+728,Write short notes on the following: Constructional details of a backbone frame. Design aspects of an alloy wheel.,L2 – Understand,Explain
+729,"Write short notes on the following: Operation of a telescopic shock absorber. Working principle of an LED headlight. With a schematic sketch, describe the powertrain of a passenger three-wheeler.",L2 – Understand,"Describe, Explain"
+730,Design the power unit used in two-wheelers Analyse different frames used in two-wheelers,L6 – Create,Design
+731,State the features of a transverse V twin engine.,L1 – Remember,State
+732,Why is gasoline injection preferred over carburetion? List the features of radial tyres.,L2 – Understand,Explain
+733,"With illustrative sketches, explain the constructional details and the crankshaft configurations of a parallel twin engine. Sketch an air-cooling system and label its parts.",L2 – Understand,Explain
+734,"With the aid of a neat circuit, describe the constructional details and working principle of a battery coil ignition system. Sketch a two-stroke engine and label its parts.",L2 – Understand,"Describe, Explain"
+735,Apply the design aspects of the transmission system. Analyse the suspension system used in two-wheelers.,L4 – Analyze,Analyze
+736,List the types of final drive arrangements. Sketch a ball-type gear changing mechanism and identify its components.,L1 – Remember,"List, Identify"
+737,What is running in period?,L1 – Remember,Recall
+738,Explain the constructional details and working principle of a multi-plate clutch with a neat sketch.,L2 – Understand,Explain
+739,"With a neat sketch, describe a continuously variable transmission system's constructional details and working principle.",L2 – Understand,"Describe, Explain"
+740,Compare and contrast various automatic transmission systems.,L4 – Analyze,"Compare, Contrast"
+741,Compare and contrast the features of two and four-stroke engines.,L4 – Analyze,"Compare, Contrast"
+742,What is scavenging in engines? List the applications of multi-plate clutch. List the functions of a transmission system.,L1 – Remember,"List, Recall"
+743,What is the function of a synchronizer?,L1 – Remember,Recall
+744,"For a fluid coupling, the input and output speeds are 1200 rpm and 1140 rpm respectively. Find the percentage slip in power transmission. State the importance of a driveline shaft.",L3 – Apply,Determine
+745,What are chords in tyres?,L1 – Remember,Recall
+746,"With a neat layout, describe the constructional details and power transfer of a front engine & all-wheel drive vehicle. With a neat layout, explain the cardinal components of an electric vehicle powertrain.",L2 – Understand,"Explain, Describe"
+747,"The mass of each of the four centrifugal clutch shoes is 0.05 kg. The radius of the surface is 0.15 m, and the coefficient of friction is 0.4. If the engine speed is 3000 rpm, find the torque transmitted by the clutch.",L3 – Apply,Determine
+748,"The fuel economy of an ICE Tiago is 15 km/L, and the energy consumption of an equivalent EV Tiago is 0.2 kWh/km for a 600 km drive. Take the fuel cost as ?100.8 per litre and the cost of electricity as ?7 per kWh. Calculate the operational costs of both vehicles.",L3 – Apply,Calculate
+749,List the various four-wheel drive modes. Briefly describe the function of any three engine components.,L2 – Understand,Describe
+750,"The frictional coefficient of a multi-plate clutch is 0.45, and the inner and outer diameters of the clutch plates are 0.1 m and 0.2 m, respectively. Calculate the torque and power transmitted by the clutch if the axial force acting on the clutch is 4000 N, the number of friction plates is three, and the rotational speed is 3000 rpm.",L3 – Apply,Calculate
+751,"With a neat layout, describe a front engine front wheel drive vehicle's constructional details and power flow.",L2 – Understand,Describe
+752,"With illustrative sketches, describe the four-stroke SI engine's constructional details and working principle.",L2 – Understand,"Describe, Explain"
+753,"An electric car has a battery capacity of 90 kWh, which is charged by an 11kW charger, and the cost of electricity is ?11 per kWh. The energy consumption of the vehicle is 0.2 kWh/km. Calculate the charging time and the total cost of charging. Assume the range per full charge as 600 kms.",L3 – Apply,Calculate
+754,Compare and contrast between various automatic transmission systems.,L4 – Analyze,"Compare, Contrast"
+755,"The engine speed of a vehicle is 1500 rpm, and the power at the input shaft is 50 kW. If the transmission efficiency is 92%, find the output power of the fluid coupling and the torque transmitted by the engine shaft.",L3 – Apply,Determine
+756,"The input torque of a torque converter is 500 Nm, and the torque ratio is 3. Find the output torque and slip percentage if the impeller speed is 1800 rpm and the turbine speed is 1600 rpm.",L3 – Apply,"Apply, Determine"
+757,Write simple C programs using basic constructs Design searching and sorting algorithms using arrays and strings.,L2 – Understand,Explain
+758,What is the correct way to declare a constant in C? (a) int const a; (b) constant int a; (c) #define a (d) Both (a) and (c) What is the purpose of escape sequence?List four escape sequence with an example.,L1 – Remember,"Define, List, Recall"
+759,"Evaluate the output of the code by simplifying step by step according to precedence and associativity #include <stdio.h> int main() { int a=10, b=3, c=2, d=4, result; result=a+a*-b/c%d+c*d; printf(""%d"", result); return 0; }",L5 – Evaluate,Evaluate
+760,"What will be output of the following C code? Give reason. #include<stdio.h> int main() { int x=5,y=3,d; d=(x>y) ? x++ : y--; printf(""%d"",d); return 0; }",L2 – Understand,Explain
+761,"What will be output of the following C code? Give reason. #include<stdio.h> int main() { char ch='c'; switch(ch) { case 'b': printf(""B""); default: printf(""C""); case 'a': printf(""A""); break; } return 0; }",L2 – Understand,Explain
+762,"What will be output of the following C code? Give reason. #include<stdio.h> int main() { int p; for(p=10;p>0;) p=p-1; printf(""%d"",p); return 0; }",L2 – Understand,Explain
+763,"Write a C program to categorize a bowler of a cricket team by reading the bowling speed. The bowler is a very slow bowler when the bowling speed is less than equal to 90kmph, slow for 91 to 100 kmph, medium fast when it is 101 to 120 kmph,fast medium for 121 to 139kmph and fast when greater than equal to 140kmph.",L2 – Understand,Explain
+764,In what situations a switch case is used instead an else-if ladder? Provide an example to illustrate it?,L2 – Understand,Illustrate
+765,"Write a C program to read a character data type value named ‘monsoon’ that prints the following using a menu driven statement. G/g – Green Alert: Light showers or dry weather, perfect for outdoor activities. Y/y- Yellow Alert: Moderate rainfall, be cautious in low-lying areas and carry an umbrella. O/o- Orange Alert: Heavy rainfall, stay indoors if possible, stock up on essentials, and be prepared for any potential disruptions. R/r- Red Alert: Extremely heavy rainfall, evacuate if instructed, avoid travel, and prioritize safety.",L2 – Understand,Explain
+766,Write a C program for a cloth shop to provide discount for the first 50 customers.,L2 – Understand,Explain
+767,"Write a program for a pet shop to read the maximum age of the senior citizen ‘age_s ’and the minimum age of kid ‘age_k’ available in the house until the user wishes. The customer can have a pet only if there are no senior citizens above the age of 60, and kids below the age of five. Print the number of customers who have visited the pet shop for purchase and the number of customers eligible to get a pet. Explain about the various jump statements available in C with examples.",L2 – Understand,Explain
+768,A Tennis club classifies its members as follows: “Child” if aged less than 10 “Junior” if aged 10 to 17 “Adult” if aged 18 to 59 “Senior” if aged 60 or older. Write a C program that reads an integer array named age[] to hold the age of ‘n’ members.The program must display the count of members in each category .,L2 – Understand,Explain
+769,CO2: Design searching and sorting algorithms using arrays and strings. CO3: Implement modular applications using Functions and pointers. CO4: Develop and execute applications using structures and Unions.,L3 – Apply,Apply
+770,What is the limitation of getting string input using scanf(“%s”) write any two ways to overcome it. Write the syntax for calloc and provide an example stating the purpose.,L1 – Remember,Recall
+771,"Trace the following program and write the output? #include<stdio.h> int fun(int arr[ ]) { arr=arr+1; printf((""%d"",arr[0]); } int main(){ int a[]={5,10,15}; fun(arr); printf(""%d"",a[0]); printf(""%d"",a[1]); return 0; }",L2 – Understand,Explain
+772,"What is the output of the following code ? #include<stdio.h> enum hello {a,b = 99,c,d = -1}; int main() { enum hello m; printf(""%d \t %d \t%d \t %d "",a,b,c,d) return 0; }",L1 – Remember,Recall
+773,Write a program that fills a five-by-five matrix as follows: Upper left triangle with 1s Lower right triangle by -1s Right to left diagonal with zeros. List any four-string functions and explain its usage with an example,L2 – Understand,Explain
+774,"Write a program to print the number of characters, words, and lines in the entered paragraph. Discuss the storage classes available in C with examples. What is recursion? Explain with example.",L2 – Understand,"Explain, Discuss"
+775,Write a program to allocate memory to read the washing time (in minutes) and rinsing time (in minutes) for ‘n’ washing machines dynamically. Find the total time taken by ‘n’ washing machine. Sample Input: No:of machines :1 Wash_time:45 Rinse_Time:30 Total_time:1 hr 15 mins,L3 – Apply,Determine
+776,What is Pointer? What is the difference between normal arithmetic and pointer arithmetic? Explain with example.,L4 – Analyze,Analyze
+777,Write a modular program to find whether all the elements of a 1- D array with n elements a1 is present in a2 or not.,L3 – Apply,Determine
+778,"Define a structure called TREE that would contain name, treeID_no ,Year(Year of plantation) and yield(yield for three season) as data members. Write functions to perform functionalities such as reading the data , calculating the yield of the fruits per season and printing the details. This program should read the details such as name, treeID_no and yield of three seasons for ‘n’ furit, calculate the total fruit yield per season and display all the details of ‘n’.",L3 – Apply,Calculate
+779,What is the function of an image sensor ? State Power Law Transformations Find the value of the masked pixel after a 5X5 median filter.,L3 – Apply,Determine
+780,"Discrete Fourier transform performed for the image f(m,n) is given below. What will be the value of F(0,0)? Define Contraharmonic mean filter.",L1 – Remember,Define
+781,Write the relationship of the energy level in the shell and between the shells. Define Electron Volt. compare the 3 region in output characteristics of CC amplifier,L4 – Analyze,Compare
+782,Determine the forward voltage and forward current [forward bias] for each of the diode model also find the voltage across the limiting resistor in each cases. Assumed rd’ = 10 at the determined value of forward current. OR Explain in detail about the VI Characteristics of Zener diode and discuss the influence of the Avalanche and Zener breakdown in the diode.,L3 – Apply,Determine
+783,"Explain in detail about the input and output configuration of CE Amplifier with necessary characteristic graph. OR Write the Mesh equation for network shown in below circuit. Using determinants, calculate the mesh currents I1 ,I2, I3.",L3 – Apply,Calculate
+784,Define Flux density. Write the conversion between radian to degree and degree to radian. Find the frequency and period of sinewave with rad/sec. Define Root mean square value. Draw the VI characteristics of JFET.,L3 – Apply,Determine
+785,"Derive the phasor relationship between current and voltage for Resistor, Inductor and Capacitor. OR Explain in detail about the self and mutual inductance of the coil and derive the relationship between both.",L3 – Apply,Derive
+786,Discuss in detail about the working principles of JEFET and Plot its VI characteristics. OR Discuss in detail about the working principles of MOSFET and Plot its VI characteristics.,L2 – Understand,"Discuss, Explain"
+787,"The student would be able to demonstrate an understanding of the basic principles of satellite orbits, placement and control, satellite link design and the communication system components.",L3 – Apply,Apply
+788,What is onboard processing in satellites? Write the concept of spot beams in DTH services.,L1 – Remember,Recall
+789,"An earth station situated in the Docklands of London, England, needs to calculate the look angle to a geostationary satellite in the Indian Ocean operated by Intelsat. The details of the earth station site and the satellite are as follows: Earth station latitude and longitude are 52.0°N and 0°, respectively. Satellite longitude (i.e., the sub satellite point) is 66.0° E",L3 – Apply,Calculate
+790,"A three-axis stabilized satellite has two solar arrays. Each array has an area of 5 m2. At the beginning of life each of the solar sails generate 4 kW of electrical power, which falls to 3.6 kW at the end of the satellite’s useful lifetime. 1 kW of power is needed for housekeeping (running the satellite systems) and 3 kW is devoted to the telecommunication system. Calculate the efficiency of the solar cells at beginning of life. Assume an incident solar power of 1.36 kW/m2, and normal incidence of sunlight on the sails; Calculate the efficiency of the solar cells at end of life. And, If one of the solar sails fails and produces no power, how much power is available to the telecommunication system",L3 – Apply,Calculate
+791,"Assume there are two reference bursts in a frame. Each reference bursts is 576 bits. The preamble for each user burst is 560 bits and guard time equivalent number of bits is 128 bits. For 2ms frame time and 95% frame efficiency, (i)Find number of user bursts that can be supported when TDMA transmission rate is 120 Mbps. (ii) If number of bursts are 12, find TDMA transmission rate for the same. (iii)Find the number of voice channels [Voice channel rate=64 Kbps].",L3 – Apply,Determine
+792,Design a satellite system to provide communication services for a rural area. Your answer should include: Choosing the type of satellite orbit and explaining why it is suitable. Describing the main satellite subsystems and their roles. Calculating how weather conditions like rain could affect the signal and how to overcome it. Explaining the type of modulation and multiple access techniques you would use to serve multiple users efficiently.,L6 – Create,Design
+793,Under what conditions does H(X | g(Y)) = H(X|Y) ?,L2 – Understand,Explain
+794,What is source coding? Define code length & code efficiency. Give the relation between it. State any four properties of entropy.,L1 – Remember,"Define, State, Recall"
+795,"Let (X, Y) have the following joint distribution: The marginal distribution for X is ( ½ , 1/4 , 1/8 , 1/8 ) and y is ( 1/4 , 1/4 , 1/4 , 1/4 ) Find H(X,Y) State Kraft inequality for any instantaneous code. Explain the Binary Erasure Channel and prove that its capacity C = 1 – P.",L3 – Apply,Determine
+796,"The World Series is a seven-game series that terminates as soon as either team wins four games. Let X be the random variable that represents the outcome of a World Series between teams A and B; possible values of X are AA& BABABAB, and BBBAAAA. Let Y be the number of games played, which ranges from 4 to 7. Assuming that A and B are equally matched and that the games are independent, calculate H(X), H(Y), H(YIX) and H(X)Y). OR Given a Binary channel matrix , Assume P(x1) = 1/3, P(x2) = 2/3. Find H(X) , H(Y) ,H(Y/X) , I(X,Y) and draw channel diagram.",L3 – Apply,"Calculate, Determine"
+797,"Consider the random variable X = (0.49 , 0.26, 0.12, 0.04,0.04, 0.03, 0.02) Find a binary Huffman code for X. Find the expected codelength , Efficiency , Redundancy and variance for this encoding. Find a Ternary code for X OR A metric. A function p(x, y) is a metric if for all x, y, p(x, y) ?0 p(x, y) = p(y, x) p(x, y) = 0 if and only if x = y p(x, y) + p(y, z) ? p(x, z). (i) Show that p(X, Y) = H(XY) + H(YX) satisfies the first, second and fourth properties above. If we say that X Y if there is a one-to-one function mapping X to Y, then the third property is also satisfied, and p(X, Y) is a metric. (ii) Verify that p(X, Y) can also be expressed as p(X, Y) = H(X) + H(Y)-2I(X; Y) = H(X, Y) - I(X; Y) = 2H(X, Y) - H(X) - H(Y).",L3 – Apply,Determine
+798,"A source emits symbol Xi , 1 ? i ? 6 in the BCD format with probabilities of Xi is given in table, At a rate Rs = 9.6 K baud, (i) Find Transmission Rate , Data rate of source. (ii) Apply Shannon-Fano to the symbol. Are there any disadvantages in the resulting code word? (iii) What is the original symbol of Shannon-Fano coded 110011110000110101100 ? (iv) What is the data rate of the signal after Shannon-Fano coding? What is the compression factor? (v) Derive the coding efficiency, of both BCD as well as Shannon-Fano coding signal?",L3 – Apply,"Derive, Determine, Apply"
+799,"Consider a random variable that has a uniform distribution over 32 outcomes. To identify an outcome, you need a label that takes on 32 different values. Find the entropy for the same. Mention the significance of chain rule in Information Theory. Define Kullback–Leibler distance between two probability mass functions p(x) and q(x). List the assumption to be made to transfer data in the memory less channel. State Kraft inequality For any instantaneous code.",L3 – Apply,Determine
+800,"S Let X1 and X2 be discrete random variables drawn according to probability mass functions p1(·) and p2(·) over the respective alphabets X1 = {1, 2,...,m} and X2 ={m + 1,...,n}. Let X = (a) Find H (X) in terms of H (X1), H (X2), and ?. (b) Maximize over ? to show that 2H(X) ? 2H(X1) + 2H(X2) and interpret using the notion that 2H(X) is the effective alphabet size. OR Derive the relationship between Entropy and Mutual Information. Also, Find the entropy of the state X, at time n of a two-state Markov chain.",L3 – Apply,"Derive, Determine"
+801,"Let p(x, y) be given by . Find: (a) H (X), H (Y ); (b) H (X | Y ), H (Y | X); (c) H (X, Y ); (d) H (Y ) ? H (Y | X); (e) I (X; Y ); (f) Draw a Venn diagram for the quantities in parts (a) through (e). OR Explain entropy rate of a random walk for an example, that a king moves at random on an 8 × 8 chessboard. The king has eight moves in the interior, five moves at the edges, and three moves at the corners.",L3 – Apply,Determine
+802,"Consider a random variable X taking values in the set X = {1, 2, 3, 4, 5} with probabilities 0.25, 0.25, 0.2, 0.15, 0.15, respectively. (a) Find the binary and ternary Huffman codes. (b) Find the Entropy, expected code length, Variance, Redundancy, Efficiency for this encoding.",L3 – Apply,Determine
+803,To be able to design efficient channel.,L2 – Understand,Explain
+804,"Consider a 26-key typewriter, If pushing a key result in printing the associated letter, what is the capacity C in bits? Define distortion between sequences in the rate distortion theory",L1 – Remember,"Define, Recall"
+805,"Let Pr{X = 1} = p, Pr{X = 0} =1-p , and let Y = X + Z , where Z is uniform over the interval [0, a] , a > 1 , and Z is independent of X . Calculate I(X; Y ) = H(X) - H(X|Y ) Mention the advantages of using Gaussian channels with feedback. Write any five application of Channel Coding Techniques in the communication Channel.",L3 – Apply,Calculate
+806,"Let X , Y and Z be joint random variables. Prove the following inequalities and find conditions for equality. H(X, Y|Z)?H(X|Z) and (X, Y ;Z)? I(X;Z) .",L3 – Apply,Determine
+807,"Compare the Huffman coding and Shannon – Fano coding algorithms for data compression. For a discrete memory less source ‘X’ with six symbols x1 to x6. Find the compact code for every symbols if the probability distribution is {0.3, 0.25, 0.2,0.12, 0.08, 0.05}, Calculate entropy of the source, Average length of the code, efficiency and redundancy of the code",L4 – Analyze,Compare
+808,"A discrete memory less source emits a sequence of statistically independent binary digits with probabilities p(1) = 0.005 and p(0) =0.995. The digits are taken 100 at a time and a binary code word is provided for every sequence of 100 digits containing three or fewer ones. (a) Assuming that all code words are the same length, find the minimum length required to provide code words for all sequences with three or fewer ones. and Calculate the probability of observing a source sequence for which no code word has been assigned.",L3 – Apply,"Calculate, Determine"
+809,"Consider a constant signal V in the presence of iid observational noise {Zi}. Thus Xi = V + Zi, where V~N(0,S) , and Zi are iid ~N(0,N) . Assume V and {Zi} are independent. Does {Xi} have an AEP? That is, does logf( Discuss with necessary derivation",L2 – Understand,Discuss
+810,Write your understanding about Reed-Solomon Codes. Discuss the polynomial function performed using Reed-Solomon Codes and find the inverse of the same function. With an detailed example explain how LDPC Codes is used as the Channel coding technique. With an detailed example explain how TCM Codes is used as the Channel coding technique.,L3 – Apply,Determine
+811,Suggest the best coding technique to Construct a communication channel without noise. Mention which channel will you select for attaining maximum capacity. Justify your answer with an example of your choice.,L5 – Evaluate,Justify
+812,what is ensemble Average? Define Periodogram.,L1 – Remember,"Define, Recall"
+813,If Bartlett’s method is used to estimate the power spectrum of a process from a sequence of N=2000 samples. What is the minimum length L that may be used for each sequence if we are to have a resolution of del f =0.005?,L3 – Apply,Calculate
+814,What are the problems cast in the wiener filtering process? Write the range of µ in adaptive filtering and its role in filtering technique.,L1 – Remember,Recall
+815,what is the need of signal detection and estimation? Mention the role of timing phase in symbol estimation.,L1 – Remember,"Mention, Recall"
+816,Why the transmitting and receiving signal should synchronized?,L2 – Understand,Explain
+817,a) State Special type of Random Process. Derive the Yule-Walker equation from the Autoregressive Moving Average Random Process b) Explain in detail about the spectral factorization with an appropriate example,L3 – Apply,Derive
+818,a) The power spectrum of a random process x(n) (5+4cos2w) /(10+6cosw) Find the whitening filter H(z) that produces unit variance white noise when the input is x(n).,L3 – Apply,Determine
+819,"a)b) For the random process generated as where is white noise with mean and variance . Design a first order linear predictor that minimizes the mean-square error in the prediction of , and find the minimum mean square error. Consider the predictor of form . Find the value of c, (0) and (1) that minimize the mean square error.",L6 – Create,Design
+820,b)Derive the Wiener-Holf equation using FIR model and determine the minimum mean square error in detail.,L3 – Apply,"Determine, Derive"
+821,a) how the signal detection is done in M-aray Signalling? Explain in detail about the minmax decision criteria.,L2 – Understand,Explain
+822,b)Explain the Kalman filter estimation approach in detail. Derive the expression for Kalman gain that minimizes mean square error.,L3 – Apply,Derive
+823,a) How the Carrier Recovery and Symbol Synchronization is performed in Signal Parameter estimation,L2 – Understand,Explain
+824,What is inter-modulation and how its effects are reduced in FDMA system ? Draw T1 carrier 24 Chanel TDM frame and explain.,L2 – Understand,Explain
+825,What is inter-modulation? Write a short note on concatenated codes.,L1 – Remember,Recall
+826,(i) Calculate the error probability of a 16 QAM Modulation scheme for Eb/No = 7 Db (ii) List the merits and demerits of ARQ.,L3 – Apply,Calculate
+827,For the FDMA System with Total Bandwidth in 200KHZ and it has 10 Channels Calculate BW for each channel. List the frequency planning Types in FDMA Satellite Transponder.,L3 – Apply,Calculate
+828,Find Total Guard Band of FOMA which has 5 channels with each 25KHz and Total Bandwidth 150KHZ (Loss). State the significance of interleaving in satellite communication.,L3 – Apply,Determine
+829,"Elaborate the method in which the available frequency spectrum is divided into smaller frequency spectrum is divided into smaller frequency channels, each assigned to a specific user or group of users. Explain it with necessary block and equation.",L2 – Understand,Explain
+830,"A satellite link achieves a CNR in the receiver under clear air conditions of 14.0 dB (14.0 dB = power ratio of 25.) The receiver has a SRRC filter with a noise bandwidth of 1.0 MHz and a roll off factor of 0.3, with ideal correlation detection BPSK and QPSK demodulators. What are the bit rate, symbol rate, occupied (absolute) bandwidth of the link, and BER when the link is operated: i) with BPSK modulation ii) with QPSK modulation If rain attenuation on the link causes the CNR of the received signal to fall by 3 dB, what are the new BER values for BPSK and QPSK modulations? Assume that ideal SRRC filters are used.",L1 – Remember,Recall
+831,"(i) Design an encoder for (7,4) binary cyclic generated by g(x)=1+x+x3 and verify its operation using message vector 1010. (ii) Discuss in detail the differences between FEC and ARQ. Cite the scenarios when each of the error control technique will be suitable.",L6 – Create,Design
+832,"A satellite link uses a bandwidth of 10 MHz in a 52 MHz wide Ku-band transponder. The transmitter and receiver have SRRC bandpass filters with roll-off factor ?= 0.2. The overall (CNR)o ratio for the carrier in the receiver is 16.0 dB in clear air, falling below 13.0 dB for 0.1% of an average year. The transmitter and the receiver have both BPSK and QPSK modulators and demodulators. The implementation margin for the BPSK link is 0.2 dB and for the QPSK link 0.4 dB. Determine the bit rate that can be sent through the link with BPSK, and with QPSK. Find the bit error rate for each modulation in clear air conditions and for the 0.1% of the year conditions. Which modulation would you recommend for this system?",L3 – Apply,"Determine, Apply"
+833,A satellite in an elliptical orbit around the earth has an apogee of 39 152 km and a perigee of 500 km. What is the orbital period of this satellite? Give your answer in hours. State the Mean Time Between Failures (MTBF).,L1 – Remember,"State, Recall"
+834,Explain in detail about the Reconfigurable CMOS receivers for Global Navigation Satellite Systems. OR With the necessary derivation discuss about the Hohmann Transfer orbit and its importance in the satellite launch.,L2 – Understand,"Explain, Discuss"
+835,"A particular launch from Cape Canaveral released a TDRSS satellite into a circular low orbit, with an orbital height of 270 km. At this point, the TDRSS orbit was inclined to the earth’s equator by approximately 28°. The TDRSS satellite needed to be placed into a GTO once released from the launch adaptor, with the apogee of the GTO at geostationary altitude and the perigee at the height of the original circular orbit. (i) What was the eccentricity of the GTO? (ii) What was the period of the GTO? (iii) What was the difference in velocity of the satellite in GTO between when it was at apogee and when it was at perigee? OR With a neat diagram, explain the procedure for measuring critical satellite parameters like C/N0 and G/T. Emphasize on the significance of these parameters",L2 – Understand,Explain
+836,State the requirement of “Satellite Structure”.,L1 – Remember,State
+837,Downlink frequency of a satellite link= 12GHz. Transmit Power = 6W. Antenna Gain = 48.2 dB. Find EIRP.,L3 – Apply,Determine
+838,An antenna has a noise temperature of 35K and it’s matched into a receiver which has noise temperature of 100K. Calculate noise power density.,L3 – Apply,Calculate
+839,What is the gain offers by the transponder? Write the Bit error rate of BPSK. Define Turbo Code. Mention the advantage of CDMA. List the applicationS of satellite communication.,L1 – Remember,"Define, List, Mention"
+840,How does GPS work in Phone?,L2 – Understand,Explain
+841,With the necessary illustration and derivation explain in detail about the Look Angle in orbital perturbation.,L2 – Understand,Explain
+842,"A particular launch from Cape Canaveral released a TDRSS satellite into a circular low orbit, with an orbital height of 270 km. At this point, the TDRSS orbit was inclined to the earth’s equator by approximately 28°. The TDRSS satellite needed to be placed into a GTO once released from the launch adaptor, with the apogee of the GTO at geo-stationary altitude and the perigee at the height of the original circular orbit. Find the eccentricity and period of the GTO, and find the difference in velocity of the satellite in GTO between when it was at apogee and when it was at perigee? Note: Assume the average radius of the earth is 6378.137 km and Kepler’s constant has the value 3.986 004 418 × 105 km3/s2",L3 – Apply,Determine
+843,Explain attitude control and station keeping control mechanism in satellite communication.,L2 – Understand,Explain
+844,State the features of Geostationary satellite orbit. Mention its Advantages and Disadvantages.,L1 – Remember,"State, Mention"
+845,"A satellite circuit has the uplink decilogs: EIPR-56, [G/T]- -2, [FSL]- 202, [RFL]- 2, [AA]- 0.5, [AML]- 0.5 ; Downlink decilogs: EIPR-34, [G/T]- 16, [FSL]- 198, [RFL]- 2, [AA]- 0.5, [AML]- 0.5. Calculate the overall [C/No] value. Explain the transponder module of Communication subsystem of a satellite. Derive the expression for combined uplink and downlink Carrier to Noise ratio. Explain in detail about the TDM standards of satellite subsystem. Write a note on Interleaving Code. Discuss the Satellite switched TDMA with onboard processing in detail.",L3 – Apply,"Calculate, Derive"
+846,What is Multiple access Technique in satellite Communication? Explain CDMA technique in detail. Detail about the Techniques involved in the design of VSAT system With necessary block diagram explain the GPS architecture with receiver and codes.,L2 – Understand,Explain
+847,Design of various neural networks,L6 – Create,Design
+848,Discuss hybrid soft computing,L2 – Understand,Discuss
+849,"Explain in detail with appropriate examples and expressions, the Four modes of Fuzzy Approximate Reasoning in the Fuzzy Logic Implementations.",L2 – Understand,Explain
+850,Discuss in detail with appropriate illustrations the Architecture and Algorithm of the Radial Bias Function Network.,L2 – Understand,Discuss
+851,Discuss in detail with appropriate illustrations the Architecture and Algorithm of the Perceptron Algorithm for Single Output classes and Multiple Output Classes.,L2 – Understand,Discuss
+852,"Using back- propagation network, find the new weights for the network shown below. It is presented with the input pattern [0,1] and the target output is 1. Use Learning Rate ? = 0.25 and binary sigmoidal activation function.",L3 – Apply,Determine
+853,Ability to analyse AC circuits for phase relationship and power calculation,L4 – Analyze,Analyze
+854,Ability to design and analyse first and second order AC circuits,L4 – Analyze,Analyze
+855,Ability to analyse inductively coupled circuits and two port networks,L4 – Analyze,Analyze
+856,Find the period of periodic waveform with a frequency of a. 60 Hz. b. 1000 Hz.,L3 – Apply,Determine
+857,"(i) Using the general approach to mesh analysis, find the current I1 in Fig. shown below",L3 – Apply,Determine
+858,"(ii) Using the format approach to mesh analysis, find the current I2 in Fig. Shown below.",L3 – Apply,Determine
+859,"(i) Using the format approach to nodal analysis, find the voltage across the 4 ? resistor in Fig. shown below.",L3 – Apply,Determine
+860,"(ii) Using the superposition theorem, find the current I through the 4 ? reactance (XL2 ) in Fig. Shown below",L3 – Apply,Determine
+861,(i) Derive the Expression for the Voltages and Currents in a Series Resonant Circuit with appropriate graphical representation.,L3 – Apply,Derive
+862,"(ii) With appropriate illustration, Derive the Bandwidth of a RLC Circuit in Resonant Network.",L3 – Apply,Derive
+863,(i) Explain in detail with neat circuit diagram the Characteristics of the Series RLC Resonant Circuit and also derive the Resonant Frequency of the Same.,L3 – Apply,Derive
+864,"(i) Find the Norton equivalent circuit for the network in the shaded area in Fig. Shown below. (ii) Given the network in Fig. shown below, find the value of RL for maximum power to the load, and find the maximum power to the load.",L3 – Apply,Determine
+866,"Find the Canonical POS for the given function F(A,B,C) = ? ( 2,4,5,6) and write the expression.",L3 – Apply,Determine
+867,Draw the 4-bit Adder –Subtractor circuit,L2 – Understand,Explain
+868,Give the bit-pair recoding of the number.10001111010001,L2 – Understand,Explain
+869,What are called as special values in IEEE floating point representation and why we need it?,L1 – Remember,Recall
+870,Explain the concept behind the Booth’s multiplication algorithm and multiply M=010111 and Q=010011 using this algorithm.,L2 – Understand,Explain
+871,Write and explain Non restoring algorithm. And divide 11 by 5 using this algorithm,L2 – Understand,Explain
+872,Express the numbers 384 in IEEE 32-bit floating-point format The number 1 10000011 11000000000000000000000 use the IEEE 32-bit floating-point format. What is the equivalent decimal value?,L1 – Remember,Recall
+873,Design an Application that uses different concepts of Image Processing.,L6 – Create,Design
+874,Critically Analyse different Approaches to different modules of Image Processing.,L4 – Analyze,Analyze
+875,"Describe in detail with appropriate examples, the types of images based on attributes and based on colour. Also discuss about the classification based on dimensions and data types.",L2 – Understand,"Describe, Discuss"
+876,Perform the Histogram Specification on the given 8 x 8 Image. Also the Target histogram is specified. Target Histogram: Write briefly the Applications of Histogram Equalization.,L2 – Understand,Explain
+877,"Design the PLA Programming structure for the 4 Boolean functions listed below. Also minimize the number of product terms. A(x, y, z)",L6 – Create,Design
+878,"For the following C statement, what is the corresponding MIPS Assembly code? Assume that the variables f, g, h, and i are given and could be considered 32-bit integers as declared in a C program. Use a minimal number of MIPS assembly instructions. f = g + (h - 5);",L1 – Remember,"State, Recall"
+879,Define Amdahl's law.,L1 – Remember,Define
+880,What are the differences between CISC & RISC processors?,L1 – Remember,Recall
+881,Why is the Wait for Memory-Function-Completed step needed when reading from or writing to the main memory?,L2 – Understand,Explain
+882,Define Structural Hazard in Pipelining and state an example.,L1 – Remember,"Define, State"
+883,"Registers R4 and R5 contain the decimal numbers 2000 and 3000 before each of the following addressing modes is used to access a memory operand. What is the effective address (EA) in each case? 12(R4) (R4,R5) 28(R4,R5) (R4)+ -(R4)",L1 – Remember,Recall
+884,What is stack? Explain the purpose of stack to execute a subroutine and nesting of subroutines in RISC processors.,L2 – Understand,Explain
+885,"into four classes according to their CPI (class A, B, C, and D). P1 with a clock rate of 2.5 GHz and CPIs of 1, 2, 3, and 3, and P2 with a clock rate of 3 GHz and CPIs of 2, 2, 2, and 2. Given a program with a dynamic instruction count of 1.0E6 instructions divided into classes as follows: 10% class A, 20% class B, 50% class C, and 20% class D, which implementation is faster? What is the global CPI for each implementation? Find the clock cycles required in both cases.",L3 – Apply,"Determine, Apply"
+886,"What are the five general steps followed to fetch and execute an instruction? Draw the data path to achieve those 5 stages. Using this, write the Sequence of actions needed to fetch and execute the instructions: a) Add R3, R4, R5 b) Load R5, X(R7).",L1 – Remember,Recall
+887,What is pipelining? What are the advantages of pipelining? Draw the pipelined version (5 stage) of data path and control to fetch and execute an instruction.,L1 – Remember,Recall
+888,What is addressing mode? Write in detail about any 5 addressing modes with suitable example.,L1 – Remember,Recall
+889,What is Data Hazard and Control Hazard? Brief about the solutions to overcome each of these Hazards.,L1 – Remember,Recall
+890,Draw the Mathematical Model of Artificial Neuron. Also differentiate the terminology relationships between Biological Neuron and Artificial Neuron.,L4 – Analyze,Differentiate
+891,It is necessary to compare Two Sensors based upon their detection levels and gain settings. The table of gain setting and sensor detection levels with a standard item being monitored providing typical membership values to represent the detection levels for each sensor in the table given below. Calculate:,L4 – Analyze,Compare
+892,Find the complement of the expression (x+y’+z)(x’+z’)(x+y),L3 – Apply,Determine
+893,State DeMorgan’s theorem.,L1 – Remember,State
+894,What do you mean by weighted code? Give example.,L2 – Understand,Explain
+895,Design a BCD to Decimal Decoder using the unused combinations of the BCD code as don’t care conditions.,L6 – Create,Design
+896,What is Gray code? Design a 4 bit Gray to binary code converter.,L6 – Create,Design
+897,What is Priority encoder? How it works?,L1 – Remember,Recall
+898,Briefly explain about the Look Ahead Carry Adder.,L2 – Understand,Explain
+899,Design a combinational circuit for 3 bit Subtractor.,L6 – Create,Design
+900,"Two resistors R1 and R2 are connected in Parallel and a Voltage of 200V DC is applied to the terminals. The total current drawn is 20A, R1=30 ?. Find R2 and power dissipated in each resistor, in the circuit shown below.",L3 – Apply,Determine
+901,(i) Find the Equivalent resistance between the terminals A and B.,L3 – Apply,Determine
+902,"(i) Calculate the following for the circuits given, (a) Total resistance offered to the Source. (b) Total Current from the Source. (c) Power Supplied by the Source.",L3 – Apply,Calculate
+903,(ii) For the given circuit find the branch currents and voltages by applying KVL.,L3 – Apply,"Determine, Apply"
+904,"(i) State Thevenin’s Theorem. Find the Thevenin equivalent circuit for the circuit given below. (ii) Using the Superposition theorem, determine the current through the Resistor R2.",L3 – Apply,Determine
+906,Q.No Questions Marks CO BL 1. Define: Sampling and Quantization.,L1 – Remember,Define
+907,2 1 1 2. What is the Role of Compression in File Format? 2 1 2 3. An image is 2400 pixels wide and 2400 pixels high. The image was scanned at 300dpi. What is the physical size of the image? 2 1 5 4. Compute the complex conjugate and Hermitian Matrix of F.,L3 – Apply,Compute
+908,-2 7-j 2 2 5 5. Write briefly about Order Statistics Filter.,L2 – Understand,Explain
+909,"Q.No Questions Marks CO BL 6. Describe in detail with appropriate examples, the types of images based on attributes and based on colour. Also discuss about the classification based on dimensions and data types. 8 1 2 7. Enumerate in detail with appropriate description and expression, the noise categories based on distribution, where the pixel values are characterized by a Random Variable. 8 3 2 8. Explain in detail about how the Image can be restored using the Constrained Linear Algebraic method, assuming no knowledge about the noise present in the image. 8 3 3 9. Consider a 4- pt DFT; Find the Basis Function, Sequency and State Whether it is Unitary or Not. 8 2 5 10. Explain in detail with appropriate expressions, the Multi Resolution expansion using Discrete Wavelet Transform (DWT). 8 3 2 11. Explain in detail about how the Image can be restored and noise can be removed using the Wiener Filter, assuming partial knowledge of the degradation function is known. 8 3 3",L3 – Apply,Determine
+910,Gray Levels (Rk) 0 1 2 3 4 5 6 7 Number of Pixels (Pk) 0 0 0 0 20 20 16 8 Write briefly the Applications of Histogram Equalization.,L2 – Understand,Explain
+911,"Q.No Marks CO BL 1 Write the relationship of the energy level in the shell and between the shells. 2 4 1 2 Define Electron Volt. 2 4 1 3 Illustrate the conduction in semiconductor due to electron and hole. 2 4 2 4 compare the 3 region in output characteristics of CC amplifier 2 5 2 5 In a common base connection, current amplification factor is 0.9. If the emitter current is 1mA, determine the value of base current. 2 5 2 6 How will you find the voltage across the resistor in series is the current flow in the circuit is not given? 2 1 1 7 If R1 = 2O, R2 = 4O, R3 = 6O, determine the electric current flows in the circuit below.",L4 – Analyze,Compare
+912,Determine the forward voltage and forward current [forward bias] for each of the diode model also find the voltage across the limiting resistor in each cases. Assumed rd' = 10? at the determined value of forward current.,L3 – Apply,Determine
+913,9b Explain in detail about the input and output configuration of CE Amplifier with necessary characteristic graph.,L2 – Understand,Explain
+,,,
+915,"Find the Canonical POS for the given function F(A,B,C) = ? ( 2 1 3 2,4,5,6) and write the expression. 3. 3Draw the 4-bit Adder –Subtractor circuit 2 1 2 4. 4Give the bit-pair recoding of the number.10001111010001 2 2 3 5. 0What are called as special values in IEEE floating point 2 2 1",L3 – Apply,Determine
+916,"5representation and why we need it? Part B (2 x 13 = 26 Marks) 6(a) Reduce the following function using k-map and implement 5 1 3 (i) in basic gates f(A, B,C) = A’C+ AB’C+B’C’ (ii) a) Subtract (1010) from (1111) using 1's complement 8 1 2 b) Subtract (100) from (11) using 2's complement. c) Subtraction 831 from 670 using 10's complement d) Subtract 231 from 470 using 9's complement method 6(b) Reduce the Boolean expression: A = XY + X(Y+Z) + 5 1 2 (i) Y(Y+Z) using Boolean Algebra (ii) Implement the following Boolean function with NAND 8 1 3 gates(2 input ): F (x, y, z) = ?(1, 2, 3, 4, 5, 7) 7(a) Explain the concept behind the Booth’s multiplication 13 2 3 (i) algorithm and multiply M=010111 and Q=010011 using this 7(b) Write and explain Non restoring algorithm. And divide 11 13 2 3 (i) by 5 using this algorithm Part C (01 x 14 = 14 Marks) Q. No Questions Marks CO BL 8 Simplify the following in 8 1 3 (i) and implement in basic gates F(A, B, C, D) = (ii) a) Express the numbers 384 in IEEE 32-bit floating-point 3 + 3 2 2 b) The number 1 10000011 11000000000000000000000 use the IEEE 32-bit floating-point format. What is the ~~~~~~~~~~~~All the Best~~~~~~~~~~~~~~~~",L3 – Apply,Apply
+917,"CO4:State the fundamentals of computer systems and analyze the execution of an instruction CO5: Analyze different types of control design and identify hazards BL –Bloom’s Taxonomy Levels (L1-Remembering, L2 – Understanding, L3 – Applying, L4 - Analyzing, L5 – Evaluating, L6 Part A (5 x 02 = 10 Marks) Q. No Questions Marks CO BL",L4 – Analyze,Analyze
+918,"1For the following C statement, what is the corresponding MIPS 2 4 3 Assembly code? Assume that the variables f, g, h, and i are given and could be considered 32-bit integers as declared in a C program. Use a minimal number of MIPS assembly instructions.",L1 – Remember,"State, Recall"
+919,Define Amdahl's law. 2 4 1 3. 3What are the differences between CISC & RISC processors? 2 4 2 4. 4Why is the Wait for Memory-Function-Completed step needed 2 5 2 when reading from or writing to the main memory?,L1 – Remember,"Define, Recall"
+920,"0Define Structural Hazard in Pipelining and state an example. 2 5 2 Part B (2 x 13 = 26 Marks) 6(a) Registers R4 and R5 contain the decimal numbers 2000 and 5 4 3 (i) 3000 before each of the following addressing modes is used to access a memory operand. What is the effective address (EA) (ii) What is stack? Explain the purpose of stack to execute a 8 4 2 subroutine and nesting of subroutines in RISC processors. 6(b) Brief about Von Neumann Architecture with neat diagram. 5 4 2 (i) (ii) Consider two different implementations of the same 8 4 4 instruction Set architecture. The instructions can be divided into four classes according to their CPI (class A, B, C, and D). P1 with a clock rate of 2.5 GHz and CPIs of 1, 2, 3, and 3, and P2 with a clock rate of 3 GHz and CPIs of 2, 2, 2, and 2. Given a program with a dynamic instruction count of 1.0E6 instructions divided into classes as follows: 10% class A, 20% class B, 50% class C, and 20% class D, which implementation",L2 – Understand,Explain
+921,What is the global CPI for each implementation?,L1 – Remember,Recall
+922,"Find the clock cycles required in both cases. 7(a) What are the five general steps followed to fetch and execute 13 5 2 an instruction? Draw the data path to achieve those 5 stages. Using this, write the Sequence of actions needed to fetch and 7(b) What is pipelining? What are the advantages of pipelining? 13 5 2 Draw the pipelined version (5 stage) of data path and control to fetch and execute an instruction. Part C (01 x 14 = 14 Marks) Q. No Questions Marks CO BL 8 What is addressing mode? Write in detail about any 5 7 4 2 (i) addressing modes with suitable example. (ii) What is Data Hazard and Control Hazard? Brief about the 7 5 2 solutions to overcome each of these Hazards. ~~~~~~~~~~~~All the Best~~~~~~~~~~~~~~~~",L3 – Apply,Determine
+923,,,
+924,Find the complement of the expression (x+y’+z)(x’+z’)(x+y) 2 1 3,L3 – Apply,Determine
+925,. Convert (41.6875)10 to Binary. 2 1 3,L3 – Apply,Apply
+926,"What do you mean by weighted code? Give example. 2 2 1 5. Obtain the logic circuit diagram for 1-bit comparator. 2 2 2 Part B (2 x 13 = 26 Marks) Q. No Questions Marks CO BL 6(a) Design a BCD to Decimal Decoder using the unused 8 2 4 (i) combinations of the BCD code as don’t care conditions. (ii) Translate each of the following POS expressions into its 5 1 3 equivalent logic gate circuit: c) (A+B+C)(A’+B+C’)(A+B+C’) 6(b) (i) Simplify the Boolean function using Kmap 8 1 4 F?w,x, y,z? ? ??1,3,7,11, 15?, which has the don’t care conditions d?w,x, y,z? ? ??0,2,5?. (ii) Implement the Boolean function with Multiplexer. 5 2 5 ??(??, ??, ??, ??) = ??(??, ??, ????) 7(a) What is Gray code? Design a 4 bit Gray to binary code 8 2 4 (i) converter. (ii) What is Priority encoder? How it works? 5 2 2 7(b) Briefly explain about the Look Ahead Carry Adder. 8 2 2 (i) (ii) Design a combinational circuit for 3 bit Subtractor. 5 2 3 Part C (01 x 14 = 14 Marks) 8 Use Quine-Mcclusky principle to simplify the following 10 1 4 (i) expression and implement using logic gates. ??= ??(??, ??, ??, ??, ??, ??, ??, ??, ????, ????, ????) (ii) Implement Equality and Inequality detector using NAND gate. 4 1 3 ~~~~~~~~~~~~All the Best~~~~~~~~~~~~~~~~",L6 – Create,Design
